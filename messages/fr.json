@@ -1,0 +1,31 @@
+{
+    "Landing": {
+        "title": "Séra - Votre sérénité fiscale",
+        "hero": {
+            "title": "Gérez votre CFE et vos taxes en toute sérénité",
+            "subtitle": "La plateforme intelligente pour les auto-entrepreneurs français. Suivez vos échéances, calculez votre CFE et restez serein face à l'URSSAF.",
+            "cta": "Démarrer gratuitement",
+            "secondaryCta": "Voir la démo"
+        },
+        "features": {
+            "title": "Tout ce dont un micro-entrepreneur a besoin",
+            "cfe": {
+                "title": "Calculateur CFE",
+                "description": "Estimez précisément votre Cotisation Foncière des Entreprises selon votre commune."
+            },
+            "tva": {
+                "title": "Suivi des seuils TVA",
+                "description": "Alertes en temps réel avant de franchir les seuils de franchise en base."
+            },
+            "deadlines": {
+                "title": "Échéances URSSAF",
+                "description": "Ne ratez plus jamais une déclaration avec notre calendrier intelligent."
+            }
+        }
+    },
+    "Common": {
+        "dashboard": "Tableau de bord",
+        "settings": "Paramètres",
+        "logout": "Déconnexion"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "Landing": {
+        "title": "Séra - Your Tax Serenity",
+        "hero": {
+            "title": "Manage your CFE and taxes with peace of mind",
+            "subtitle": "The smart platform for French auto-entrepreneurs. Track deadlines, calculate your CFE, and stay ahead of URSSAF.",
+            "cta": "Start for free",
+            "secondaryCta": "Watch demo"
+        },
+        "features": {
+            "title": "Everything a micro-entrepreneur needs",
+            "cfe": {
+                "title": "CFE Calculator",
+                "description": "Precisely estimate your Business Property Tax based on your city."
+            },
+            "tva": {
+                "title": "VAT Threshold Tracking",
+                "description": "Real-time alerts before you cross VAT exemption thresholds."
+            },
+            "deadlines": {
+                "title": "URSSAF Deadlines",
+                "description": "Never miss a declaration again with our smart calendar."
+            }
+        }
+    },
+    "Common": {
+        "dashboard": "Dashboard",
+        "settings": "Settings",
+        "logout": "Logout"
+    }
+}

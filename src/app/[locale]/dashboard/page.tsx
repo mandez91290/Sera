@@ -1,229 +1,322 @@
-import Image from 'next/image';
+'use client';
+
+import { useTranslations } from 'next-intl';
+import { motion } from 'framer-motion';
 import {
-    TrendingUp,
-    AlertCircle,
-    Clock,
-    Euro,
-    ArrowUpRight,
-    Calculator,
-    CalendarDays,
-    CheckCircle2,
-    Plus
+  TrendingUp,
+  Calculator,
+  Plus,
+  Download,
+  ShieldCheck,
+  ChevronRight,
+  CheckCircle2,
+  Calendar,
+  FileText,
 } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Progress } from '@/components/ui/progress';
+import { Badge } from '@/components/ui/badge';
+import {
+  AreaChart,
+  Area,
+  Tooltip,
+  ResponsiveContainer,
+  CartesianGrid,
+  XAxis,
+  YAxis,
+} from 'recharts';
+import { formatCurrency } from '@/lib/formatters';
+
+const data = [
+  { name: 'Jan', revenue: 2400 },
+  { name: 'Fév', revenue: 1398 },
+  { name: 'Mar', revenue: 9800 },
+  { name: 'Avr', revenue: 3908 },
+  { name: 'Mai', revenue: 4800 },
+  { name: 'Juin', revenue: 3800 },
+  { name: 'Juil', revenue: 4300 },
+];
+
+const MotionDiv = motion.div;
 
 export default function DashboardPage() {
-    return (
-        <div className="space-y-10 animate-fade-in p-2 md:p-0">
-            {/* Welcome Header */}
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-                <div>
-                    <h1 className="text-5xl font-black tracking-tighter text-navy-900 italic">Bonjour, Cédric</h1>
-                    <p className="text-navy-400 font-bold mt-2">Votre écosystème fiscal est sous contrôle.</p>
-                </div>
-                <div className="flex items-center gap-3">
-                    <div className="px-5 h-14 bg-white border border-stone-200 rounded-[20px] shadow-sm flex items-center gap-3">
-                        <span className="w-2.5 h-2.5 bg-sage-500 rounded-full animate-pulse"></span>
-                        <span className="text-sm font-black text-navy-800 tracking-tight">Q1 2026 ACTIVE</span>
-                    </div>
-                    <Button size="lg" className="h-14 px-8 bg-navy-600 hover:bg-navy-700 text-white rounded-[20px] font-black text-md shadow-lg shadow-navy-100/50">
-                        <Plus size={20} className="mr-2" />
-                        Nouveau CA
-                    </Button>
-                </div>
+  const t = useTranslations('Dashboard');
+
+  const totalRevenue = 18450;
+  const cfeAmount = 420;
+  const tvaThreshold = 39100;
+  const tvaPercentage = 47;
+  const tvaRemaining = 20600;
+  const userName = 'Cédric';
+  const city = 'Courbevoie (92)';
+
+  const deadlines = [
+    { date: '31 Jan', title: t('deadlines.urssaf'), urgent: true, daysLeft: 9 },
+    { date: '28 Fév', title: t('deadlines.urssaf'), urgent: false },
+    { date: '31 Mar', title: t('deadlines.urssaf'), urgent: false },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 font-sans text-slate-900 p-6 md:p-10 lg:p-12">
+      <div className="max-w-7xl mx-auto space-y-10">
+        {/* Professional Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-8 border-b border-slate-200">
+          <div className="space-y-4">
+            <div className="flex items-center gap-3">
+              <Badge className="bg-indigo-600 text-white border-none py-1.5 px-4 rounded-lg font-bold text-[10px] tracking-widest uppercase">
+                {t('badge')}
+              </Badge>
+              <div className="flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-100 text-[10px] font-bold uppercase tracking-widest">
+                <CheckCircle2 size={12} />
+                {t('statusBadge')}
+              </div>
             </div>
+            <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">
+              {t('greeting', { name: userName })}
+            </h1>
+            <p className="text-lg text-slate-500 font-medium">
+              {t('subtitle')}
+            </p>
+          </div>
 
-            {/* Primary Metrics Grid (Bento Style) */}
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-                {/* Metric 1: Actual Revenue */}
-                <Card className="col-span-1 md:col-span-2 rounded-[40px] border-none shadow-xl shadow-navy-50/50 bg-white group overflow-hidden relative">
-                    <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <Euro size={120} />
-                    </div>
-                    <CardHeader className="pb-2 relative z-10">
-                        <CardDescription className="text-navy-400 font-black uppercase tracking-widest text-[10px]">Total Encaissements (12m)</CardDescription>
-                        <CardTitle className="text-5xl font-black text-navy-900 tracking-tighter leading-none mt-2">18 450,00 €</CardTitle>
-                    </CardHeader>
-                    <CardContent className="pt-4 relative z-10 flex items-center justify-between">
-                        <div className="flex items-center gap-2 px-3 py-1.5 bg-sage-50 text-sage-600 rounded-xl font-black text-xs">
-                            <TrendingUp size={14} />
-                            +12.5% vs 2025
-                        </div>
-                        <p className="text-xs text-navy-300 font-bold">Prochaine déclaration: 31 Jan.</p>
-                    </CardContent>
-                </Card>
-
-                {/* Metric 2: Estimated CFE */}
-                <Card className="rounded-[40px] border-none shadow-xl shadow-navy-50/50 bg-stone-50 group hover:bg-white transition-colors overflow-hidden">
-                    <CardHeader className="pb-2">
-                        <div className="w-12 h-12 bg-amber-50 rounded-2xl flex items-center justify-center text-amber-600 mb-4 group-hover:scale-110 transition-transform">
-                            <Calculator size={24} />
-                        </div>
-                        <CardTitle className="text-3xl font-black text-navy-900 tracking-tighter">420 €</CardTitle>
-                        <CardDescription className="font-bold text-navy-400">Provision CFE</CardDescription>
-                    </CardHeader>
-                    <CardContent className="pt-4">
-                        <div className="flex items-center gap-2">
-                            <span className="w-2 h-2 bg-amber-400 rounded-full"></span>
-                            <span className="text-[10px] font-black text-navy-300 tracking-wider uppercase">Courbevoie (92)</span>
-                        </div>
-                    </CardContent>
-                </Card>
-
-                {/* Metric 3: Status */}
-                <Card className="rounded-[40px] border-none shadow-xl shadow-navy-50/50 bg-sage-400 text-white overflow-hidden relative group">
-                    <div className="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent"></div>
-                    <CardHeader className="relative z-10">
-                        <CheckCircle2 size={32} className="mb-4" />
-                        <CardTitle className="text-3xl font-black tracking-tighter italic">Serein</CardTitle>
-                        <CardDescription className="font-bold text-white/80">Aucune alerte en attente</CardDescription>
-                    </CardHeader>
-                    <div className="absolute bottom-0 right-0 w-24 h-24 bg-white/20 rounded-full blur-2xl -translate-y-4 -translate-x-4"></div>
-                </Card>
-            </div>
-
-            {/* Main Feature Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-
-                {/* TVA Threshold Section (Major Layout Enhancement) */}
-                <div className="lg:col-span-2 space-y-8">
-                    <Card className="rounded-[48px] border-none shadow-2xl shadow-navy-50 p-10 bg-white relative overflow-hidden">
-                        <div className="flex flex-col md:flex-row items-center justify-between gap-8 mb-12">
-                            <div className="max-w-md">
-                                <h3 className="text-3xl font-black text-navy-900 tracking-tightest mb-4 italic">Seuil de franchise TVA</h3>
-                                <p className="text-navy-400 font-bold leading-relaxed">
-                                    Vous êtes actuellement sous le seuil de franchise en base. <br className="hidden md:block" />
-                                    Voici votre progression vers l'assujettissement.
-                                </p>
-                            </div>
-                            {/* 3D Asset Integrated */}
-                            <div className="w-32 h-32 relative shrink-0">
-                                <Image src="/assets/tva.png" alt="TVA Asset" fill className="object-contain" />
-                            </div>
-                        </div>
-
-                        <div className="space-y-10">
-                            <div className="space-y-4">
-                                <div className="flex justify-between items-end">
-                                    <div>
-                                        <span className="text-[10px] font-black text-navy-300 uppercase tracking-[0.2em] mb-1 block">Alerte Majorée (Limite)</span>
-                                        <p className="text-2xl font-black text-navy-800">39 100,00 €</p>
-                                    </div>
-                                    <span className="text-3xl font-black text-navy-200">47%</span>
-                                </div>
-                                <Progress value={47} className="h-6 bg-stone-100 rounded-full">
-                                    <div className="h-full bg-navy-600 rounded-full shadow-lg shadow-navy-100" />
-                                </Progress>
-                            </div>
-
-                            <div className="p-6 bg-sage-50 rounded-[30px] border border-sage-100 flex items-start gap-5">
-                                <div className="p-3 bg-white rounded-2xl text-sage-600 shadow-sm shrink-0">
-                                    <TrendingUp size={24} />
-                                </div>
-                                <div>
-                                    <h4 className="font-black text-navy-900 mb-1 leading-none uppercase text-xs tracking-wider">Analyse de Trajectoire</h4>
-                                    <p className="text-sm font-bold text-navy-500 leading-relaxed italic">
-                                        "Pas de panique ! À ce rythme de facturation, vous franchirez le premier seuil en Septembre prochain. Vous avez de la marge."
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </Card>
-
-                    {/* Secondary Dashboard Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <Card className="rounded-[40px] border-none shadow-xl shadow-stone-100 bg-stone-50 p-8 flex items-center justify-between group cursor-pointer hover:bg-navy-600 transition-all">
-                            <div className="space-y-1">
-                                <h4 className="font-black text-navy-900 group-hover:text-white transition-colors italic text-xl">Calculateur CFE</h4>
-                                <p className="text-xs font-bold text-navy-400 group-hover:text-white/60">Logiciel de simulation</p>
-                            </div>
-                            <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-navy-600 shadow-sm group-hover:rotate-12 transition-transform">
-                                <Calculator size={24} />
-                            </div>
-                        </Card>
-
-                        <Card className="rounded-[40px] border-none shadow-xl shadow-stone-100 bg-white p-8 flex items-center justify-between group cursor-pointer hover:bg-sage-400 transition-all">
-                            <div className="space-y-1">
-                                <h4 className="font-black text-navy-900 group-hover:text-sage-900 transition-colors italic text-xl">Exports Fiscaux</h4>
-                                <p className="text-xs font-bold text-navy-400 group-hover:text-sage-800/60 transition-colors">Génération PDF/JSON</p>
-                            </div>
-                            <div className="w-14 h-14 bg-stone-50 rounded-2xl flex items-center justify-center text-navy-400 shadow-sm group-hover:bg-white group-hover:text-sage-600 transition-all">
-                                <Euro size={24} />
-                            </div>
-                        </Card>
-                    </div>
-                </div>
-
-                {/* Timeline Sidebar (Right Column) */}
-                <div className="space-y-8">
-                    <Card className="rounded-[48px] border-none shadow-2xl shadow-navy-50 p-10 bg-white">
-                        <h3 className="text-2xl font-black text-navy-900 mb-10 flex items-center gap-3">
-                            <CalendarDays size={24} className="text-navy-400" />
-                            Agenda Fiscal
-                        </h3>
-
-                        <div className="space-y-10 relative">
-                            {/* Timeline Line */}
-                            <div className="absolute left-6 top-2 bottom-2 w-px bg-stone-100" />
-
-                            <div className="relative z-10 flex gap-6">
-                                <div className="w-12 h-12 bg-red-500 text-white rounded-2xl flex flex-col items-center justify-center font-black shadow-lg shadow-red-100 italic scale-110">
-                                    <span className="text-lg leading-none">31</span>
-                                    <span className="text-[8px] uppercase">Jan</span>
-                                </div>
-                                <div className="pt-1">
-                                    <p className="text-sm font-black text-navy-900">URSSAF CA Mensuel</p>
-                                    <span className="text-[10px] font-black text-red-500 uppercase tracking-widest bg-red-50 py-1 px-2 rounded-lg mt-2 inline-block">Urgent • J-9</span>
-                                </div>
-                            </div>
-
-                            <div className="relative z-10 flex gap-6 opacity-40 hover:opacity-100 transition-opacity group">
-                                <div className="w-12 h-12 bg-stone-100 text-stone-400 rounded-2xl flex flex-col items-center justify-center font-black group-hover:bg-navy-600 group-hover:text-white transition-all italic">
-                                    <span className="text-lg leading-none">28</span>
-                                    <span className="text-[8px] uppercase">Féb</span>
-                                </div>
-                                <div className="pt-1">
-                                    <p className="text-sm font-black text-navy-900">URSSAF CA Mensuel</p>
-                                    <p className="text-[10px] font-bold text-navy-300">À venir</p>
-                                </div>
-                            </div>
-
-                            <div className="relative z-10 flex gap-6 opacity-40 hover:opacity-100 transition-opacity group">
-                                <div className="w-12 h-12 bg-stone-100 text-stone-400 rounded-2xl flex flex-col items-center justify-center font-black group-hover:bg-navy-600 group-hover:text-white transition-all italic">
-                                    <span className="text-lg leading-none">31</span>
-                                    <span className="text-[8px] uppercase">Mar</span>
-                                </div>
-                                <div className="pt-1">
-                                    <p className="text-sm font-black text-navy-900">URSSAF CA Mensuel</p>
-                                    <p className="text-[10px] font-bold text-navy-300">À venir</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <Button variant="outline" className="w-full mt-12 h-14 rounded-2xl font-black text-navy-500 hover:text-navy-900 hover:bg-stone-50 transition-all border-stone-200">
-                            Calendrier Complet
-                        </Button>
-                    </Card>
-
-                    {/* Help Card */}
-                    <div className="p-1 w-full bg-gradient-to-br from-sage-200 via-white to-navy-200 rounded-[48px] shadow-xl shadow-stone-100 group">
-                        <div className="bg-white rounded-[44px] p-10 flex flex-col items-center text-center">
-                            <div className="w-20 h-20 relative mb-6 group-hover:rotate-12 transition-transform">
-                                <Image src="/assets/cfe.png" alt="Help" fill className="object-contain" />
-                            </div>
-                            <h4 className="font-black text-navy-900 text-xl tracking-tighter italic mb-4">Besoin d'un expert ?</h4>
-                            <p className="text-sm font-bold text-navy-400 leading-relaxed mb-8">
-                                Nos comptables partenaires sont là pour valider vos chiffres en un clic.
-                            </p>
-                            <Button className="w-full bg-navy-900 hover:bg-black text-white rounded-2xl h-14 font-black">
-                                Chat avec Séra+
-                            </Button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+          <div className="flex items-center gap-4">
+            <Button
+              variant="outline"
+              className="h-12 px-6 rounded-xl border-slate-200 font-bold text-slate-600 hover:bg-white transition-all"
+            >
+              <Download size={18} className="mr-2" />
+              {t('export')}
+            </Button>
+            <Button className="h-12 px-8 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-bold shadow-lg shadow-indigo-100 transition-all group">
+              <Plus size={20} className="mr-2" />
+              {t('addRevenue')}
+            </Button>
+          </div>
         </div>
-    );
+
+        {/* Metric Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* CA Trailing 12 Months */}
+          <div className="md:col-span-2 bg-white rounded-3xl p-8 border border-slate-200 saas-shadow-md space-y-8">
+            <div className="flex items-center justify-between">
+              <div>
+                <h2 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">
+                  {t('revenue.title')}
+                </h2>
+                <p className="text-4xl font-black text-slate-900">
+                  {formatCurrency(totalRevenue)}
+                </p>
+              </div>
+              <div className="flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-lg text-xs font-bold">
+                <TrendingUp size={14} />
+                {t('revenue.trend', { percent: '12.5', year: '2025' })}
+              </div>
+            </div>
+
+            <div className="h-[240px] w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <AreaChart data={data}>
+                  <defs>
+                    <linearGradient id="colorRevenue" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="5%" stopColor="#4f46e5" stopOpacity={0.1} />
+                      <stop offset="95%" stopColor="#4f46e5" stopOpacity={0} />
+                    </linearGradient>
+                  </defs>
+                  <CartesianGrid
+                    strokeDasharray="3 3"
+                    vertical={false}
+                    stroke="#f1f5f9"
+                  />
+                  <XAxis
+                    dataKey="name"
+                    axisLine={false}
+                    tickLine={false}
+                    tick={{ fill: '#94a3b8', fontSize: 12, fontWeight: 600 }}
+                    dy={10}
+                  />
+                  <YAxis
+                    axisLine={false}
+                    tickLine={false}
+                    tick={{ fill: '#94a3b8', fontSize: 12, fontWeight: 600 }}
+                  />
+                  <Tooltip
+                    contentStyle={{
+                      borderRadius: '12px',
+                      border: '1px solid #e2e8f0',
+                      boxShadow: '0 4px 6px -1px rgba(0,0,0,0.1)',
+                      fontWeight: '700',
+                    }}
+                  />
+                  <Area
+                    type="monotone"
+                    dataKey="revenue"
+                    stroke="#4f46e5"
+                    strokeWidth={4}
+                    fillOpacity={1}
+                    fill="url(#colorRevenue)"
+                    animationDuration={1500}
+                  />
+                </AreaChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+
+          {/* CFE Estimation */}
+          <div className="bg-white rounded-3xl p-8 border border-slate-200 saas-shadow-md flex flex-col justify-between group">
+            <div className="space-y-6">
+              <div className="flex items-center justify-between">
+                <div className="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center">
+                  <Calculator size={24} />
+                </div>
+                <Badge variant="outline" className="border-slate-100 text-slate-400">
+                  {t('cfe.estimated')}
+                </Badge>
+              </div>
+              <div>
+                <h2 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">
+                  {t('cfe.title', { year: '2026' })}
+                </h2>
+                <p className="text-4xl font-black text-slate-900">
+                  {formatCurrency(cfeAmount)}
+                </p>
+                <p className="text-xs font-semibold text-slate-400 mt-2">
+                  {t('cfe.location', { city })}
+                </p>
+              </div>
+            </div>
+            <Button
+              variant="outline"
+              className="w-full h-12 rounded-xl mt-8 border-slate-200 font-bold text-slate-600 hover:bg-slate-50 transition-all"
+            >
+              {t('cfe.action')}
+              <ChevronRight size={18} className="ml-2" />
+            </Button>
+          </div>
+
+          {/* TVA Radar */}
+          <div className="bg-white rounded-3xl p-8 border border-slate-200 saas-shadow-md space-y-8">
+            <div className="flex items-center justify-between">
+              <div className="space-y-1">
+                <h2 className="text-xs font-bold text-slate-400 uppercase tracking-widest">
+                  {t('tva.title')}
+                </h2>
+                <p className="text-xl font-bold text-slate-900 italic">
+                  {t('tva.status')}
+                </p>
+              </div>
+              <ShieldCheck size={32} className="text-emerald-500" />
+            </div>
+
+            <div className="space-y-4">
+              <div className="flex justify-between items-end">
+                <span className="text-5xl font-black text-indigo-600">
+                  {tvaPercentage}%
+                </span>
+                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                  {t('tva.threshold', { amount: formatCurrency(tvaThreshold) })}
+                </span>
+              </div>
+              <div className="h-3 bg-slate-100 rounded-full overflow-hidden">
+                <MotionDiv
+                  initial={{ width: 0 }}
+                  animate={{ width: `${tvaPercentage}%` }}
+                  transition={{ duration: 1.5, ease: 'easeOut' }}
+                  className="h-full bg-indigo-600 rounded-full"
+                />
+              </div>
+            </div>
+
+            <div className="p-4 bg-emerald-50 rounded-2xl border border-emerald-100 flex gap-4">
+              <div className="w-8 h-8 bg-white rounded-lg flex items-center justify-center text-emerald-600 saas-shadow-sm flex-shrink-0">
+                <CheckCircle2 size={18} />
+              </div>
+              <p className="text-xs text-emerald-800 font-semibold leading-relaxed">
+                {t('tva.remaining', { amount: formatCurrency(tvaRemaining) })}
+              </p>
+            </div>
+          </div>
+
+          {/* Next Deadlines */}
+          <div className="bg-white rounded-3xl p-8 border border-slate-200 saas-shadow-md space-y-8">
+            <div className="flex items-center justify-between">
+              <h2 className="text-xs font-bold text-slate-400 uppercase tracking-widest">
+                {t('deadlines.title')}
+              </h2>
+              <Calendar size={20} className="text-slate-300" />
+            </div>
+
+            <div className="space-y-6">
+              {deadlines.map((deadline, i) => (
+                <div
+                  key={i}
+                  className="flex items-center justify-between group cursor-pointer"
+                >
+                  <div className="flex items-center gap-4">
+                    <div
+                      className={`w-12 h-12 rounded-xl flex flex-col items-center justify-center font-bold text-xs ${
+                        deadline.urgent
+                          ? 'bg-indigo-600 text-white'
+                          : 'bg-slate-50 text-slate-400 group-hover:bg-slate-100'
+                      }`}
+                    >
+                      <span>{deadline.date.split(' ')[0]}</span>
+                      <span className="text-[8px] uppercase">
+                        {deadline.date.split(' ')[1]}
+                      </span>
+                    </div>
+                    <div className="space-y-1">
+                      <p className="text-sm font-bold text-slate-900">
+                        {deadline.title}
+                      </p>
+                      {deadline.urgent && deadline.daysLeft && (
+                        <span className="text-[10px] font-bold text-red-500 uppercase tracking-wider">
+                          {t('deadlines.urgent', { days: deadline.daysLeft })}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  <ChevronRight
+                    size={16}
+                    className="text-slate-200 group-hover:text-slate-900 transition-colors"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Actions / Export Belt */}
+          <div className="bg-slate-900 rounded-3xl p-8 flex flex-col justify-between text-white group cursor-pointer hover:bg-slate-950 transition-colors shadow-xl shadow-slate-200">
+            <div className="space-y-6">
+              <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center">
+                <FileText size={24} className="text-indigo-400" />
+              </div>
+              <h3 className="text-2xl font-bold leading-tight">
+                {t('export.title')}
+              </h3>
+              <p className="text-sm text-slate-400 font-medium leading-relaxed">
+                {t('export.description', { year: '2025' })}
+              </p>
+            </div>
+            <div className="flex items-center justify-between pt-8 border-t border-white/10 mt-8">
+              <span className="text-sm font-bold text-indigo-400 uppercase tracking-widest">
+                {t('export.action')}
+              </span>
+              <ChevronRight
+                size={20}
+                className="group-hover:translate-x-2 transition-transform"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Footer Note */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pt-10 text-[10px] font-bold text-slate-400 uppercase tracking-widest italic border-t border-slate-200">
+          <div className="flex items-center gap-2">
+            <ShieldCheck size={14} className="text-emerald-500" />
+            <span>{t('footer.security')}</span>
+          </div>
+          <span>{t('footer.support')}</span>
+        </div>
+      </div>
+    </div>
+  );
 }

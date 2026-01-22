@@ -1,3 +1,8 @@
+---
+name: backend
+description: Backend development with NestJS 10, Fastify, Prisma ORM, PostgreSQL/Neon, authentication (JWT + Magic Link), DTOs, validation, error handling, rate limiting, and testing
+---
+
 # Backend Development Skills
 
 > NestJS 10 + Fastify + Prisma + PostgreSQL

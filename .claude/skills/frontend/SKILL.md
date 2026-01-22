@@ -1,3 +1,8 @@
+---
+name: frontend
+description: Frontend development for Next.js 15 App Router, React Server Components, shadcn/ui, TanStack Query, Zustand, forms with React Hook Form + Zod, and French-first responsive design
+---
+
 # Frontend Development Skills
 
 > Next.js 15 + App Router + shadcn/ui + TanStack Query + Zustand

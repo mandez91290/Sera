@@ -1,3 +1,8 @@
+---
+name: french-ux
+description: French user experience including number/currency/date formatting (fr-FR), typography rules, form design conventions, error messages in French, accessibility (WCAG 2.1 AA), and mobile-first responsive design
+---
+
 # French UX & Localization Skills
 
 > French formatting, UI conventions, and accessibility

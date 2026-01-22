@@ -1,3 +1,8 @@
+---
+name: clean-code
+description: Clean code principles including Domain-Driven Design (DDD), SOLID principles, YAGNI, KISS, DRY, avoiding AI patterns, simplicity over cleverness, and writing maintainable TypeScript
+---
+
 # Clean Code Principles
 
 > DDD, SOLID, YAGNI, KISS, DRY applied to TypeScript

@@ -1,3 +1,8 @@
+---
+name: security
+description: Security best practices including OWASP Top 10 mitigations, RGPD/GDPR compliance, authentication security, input validation, encryption, rate limiting, and secure coding for sensitive fiscal data
+---
+
 # Security Skills
 
 > OWASP Top 10 + RGPD Compliance + Authentication Best Practices

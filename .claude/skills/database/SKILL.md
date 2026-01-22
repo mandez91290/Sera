@@ -1,3 +1,8 @@
+---
+name: database
+description: Database design and development with Prisma ORM, Neon serverless PostgreSQL, schema modeling, migrations, relations, transactions, query optimization, indexing, seeding, and testing patterns
+---
+
 # Database Skills
 
 > Prisma ORM + Neon Serverless PostgreSQL

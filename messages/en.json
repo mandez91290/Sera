@@ -1,31 +1,374 @@
 {
-    "Landing": {
-        "title": "Séra - Your Tax Serenity",
-        "hero": {
-            "title": "Manage your CFE and taxes with peace of mind",
-            "subtitle": "The smart platform for French auto-entrepreneurs. Track deadlines, calculate your CFE, and stay ahead of URSSAF.",
-            "cta": "Start for free",
-            "secondaryCta": "Watch demo"
-        },
-        "features": {
-            "title": "Everything a micro-entrepreneur needs",
-            "cfe": {
-                "title": "CFE Calculator",
-                "description": "Precisely estimate your Business Property Tax based on your city."
-            },
-            "tva": {
-                "title": "VAT Threshold Tracking",
-                "description": "Real-time alerts before you cross VAT exemption thresholds."
-            },
-            "deadlines": {
-                "title": "URSSAF Deadlines",
-                "description": "Never miss a declaration again with our smart calendar."
-            }
-        }
+  "Landing": {
+    "title": "Séra - Your Tax Serenity",
+    "hero": {
+      "badge": "Next-Generation Tax Management",
+      "title": "Manage your taxes with",
+      "titleHighlight": "peace of mind",
+      "subtitle": "Séra anticipates your taxes, monitors your VAT thresholds, and calculates your URSSAF contributions in real-time. Free yourself from administrative burden.",
+      "ctaPrimary": "Start for free",
+      "ctaSecondary": "Watch demo",
+      "metric1Value": "99.9%",
+      "metric1Label": "Tax accuracy",
+      "metric2Value": "€0",
+      "metric2Label": "Penalties paid",
+      "trustBadge": "Certified Status",
+      "trustDescription": "Your data is encrypted and compliant with French GDPR standards."
     },
-    "Common": {
-        "dashboard": "Dashboard",
-        "settings": "Settings",
-        "logout": "Logout"
+    "features": {
+      "heading": "Key Features",
+      "title": "Everything to manage your independent business.",
+      "subtitle": "Designed specifically for French micro-entrepreneurs.",
+      "cfe": {
+        "title": "Accurate CFE Calculator",
+        "description": "Estimate your Business Property Tax based on your exact location."
+      },
+      "tva": {
+        "title": "VAT Threshold Alerts",
+        "description": "Anticipate VAT liability with notifications based on your revenue."
+      },
+      "urssaf": {
+        "title": "Contribution Provisioning",
+        "description": "Visualize exactly how much to set aside for your URSSAF deadlines."
+      }
+    },
+    "howItWorks": {
+      "heading": "How it works",
+      "title": "Simplify your tax management in 3 steps",
+      "step1": {
+        "title": "Create your account",
+        "description": "Sign up in 2 minutes. No credit card required to start."
+      },
+      "step2": {
+        "title": "Enter your business details",
+        "description": "Specify your commune, tax regime, and projected revenue."
+      },
+      "step3": {
+        "title": "Stay worry-free",
+        "description": "Séra calculates your obligations, alerts you to deadlines, and optimizes your provisions."
+      }
+    },
+    "benefits": {
+      "heading": "Benefits",
+      "title": "Why choose Séra?",
+      "subtitle": "The platform designed by entrepreneurs for entrepreneurs.",
+      "automation": {
+        "title": "Intelligent Automation",
+        "description": "Automatic calculations based on your real revenue. No manual formulas."
+      },
+      "calendar": {
+        "title": "Unified Calendar",
+        "description": "All your tax deadlines in one view. Email and SMS reminders."
+      },
+      "compliance": {
+        "title": "100% Regulatory Compliant",
+        "description": "Updated with the latest French tax reforms in real-time."
+      },
+      "security": {
+        "title": "Bank-Grade Security",
+        "description": "Your data is encrypted and complies with GDPR. Hosted in France."
+      }
+    },
+    "pricing": {
+      "heading": "Pricing",
+      "title": "Simple and transparent pricing",
+      "subtitle": "Choose the plan that fits your needs. No hidden fees.",
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "period": "per month",
+        "description": "To get started and test the essential features.",
+        "cta": "Start for free",
+        "features": {
+          "1": "CFE calculator by commune",
+          "2": "Basic VAT threshold tracking",
+          "3": "Annual tax calendar",
+          "4": "Email reminders (7 days before)",
+          "5": "Community support"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "€4.90",
+        "period": "per month",
+        "description": "For serious auto-entrepreneurs seeking serenity.",
+        "cta": "Try Pro for free",
+        "badge": "Most popular",
+        "features": {
+          "1": "Everything in Free +",
+          "2": "Real-time provision calculator",
+          "3": "Personalized alerts (3, 7, 14 days)",
+          "4": "PDF/Excel export of declarations",
+          "5": "Revenue forecast and simulation",
+          "6": "ACRE period tracking",
+          "7": "Priority email support"
+        }
+      },
+      "expert": {
+        "name": "Expert",
+        "price": "€9.90",
+        "period": "per month",
+        "description": "For complex businesses requiring optimization.",
+        "cta": "Contact us",
+        "features": {
+          "1": "Everything in Pro +",
+          "2": "Multi-activity management",
+          "3": "Tax optimization scenarios",
+          "4": "Dedicated accountant",
+          "5": "Custom quarterly reports",
+          "6": "Video call support",
+          "7": "API for your tools"
+        }
+      }
+    },
+    "testimonials": {
+      "heading": "Testimonials",
+      "title": "What our users say",
+      "t1": {
+        "quote": "Before Séra, I spent hours calculating my CFE and provisions. Now it's automatic. I feel much more serene.",
+        "author": "Marie Lefèvre",
+        "role": "Graphic Designer, Paris"
+      },
+      "t2": {
+        "quote": "The VAT alerts saved me. I almost crossed the threshold without realizing it. Séra gave me time to prepare.",
+        "author": "Thomas Bernard",
+        "role": "Web Developer, Lyon"
+      },
+      "t3": {
+        "quote": "As an accountant, I recommend Séra to all my auto-entrepreneur clients. It's precise, reliable, and saves valuable time.",
+        "author": "Sophie Moreau",
+        "role": "Chartered Accountant, Bordeaux"
+      }
+    },
+    "faq": {
+      "heading": "FAQ",
+      "title": "Frequently asked questions",
+      "q1": {
+        "question": "How does the CFE calculator work?",
+        "answer": "Séra uses official commune data updated annually by the DGFiP. Simply enter your postal code, and we calculate your exact CFE based on your revenue and location."
+      },
+      "q2": {
+        "question": "Is Séra compliant with URSSAF regulations?",
+        "answer": "Absolutely. Our algorithms follow official URSSAF formulas to the letter. We update the platform in real-time with each regulatory change."
+      },
+      "q3": {
+        "question": "Can I export my data for my accountant?",
+        "answer": "Yes, in Pro and Expert plans, you can export your complete ledger in PDF or Excel format, ready to send to your accountant."
+      },
+      "q4": {
+        "question": "What happens if I exceed the VAT threshold?",
+        "answer": "Séra sends you alerts well before the threshold (90%, 95%, 100%). This gives you time to decide whether to cap your revenue or prepare for VAT liability."
+      },
+      "q5": {
+        "question": "Is my data secure?",
+        "answer": "Your data is encrypted with AES-256, hosted in France on ISO 27001 certified servers. We comply with GDPR and never share your information."
+      },
+      "q6": {
+        "question": "Can I cancel my subscription at any time?",
+        "answer": "Yes, you can cancel your Pro or Expert subscription at any time without commitment. You keep access until the end of the paid period."
+      }
+    },
+    "cta": {
+      "title": "Ready to simplify your tax management?",
+      "subtitle": "Join 2,400+ auto-entrepreneurs who chose peace of mind.",
+      "button": "Start for free",
+      "note": "No credit card required • 2-minute setup"
+    },
+    "social": {
+      "title": "They use Séra every day.",
+      "subtitle": "Join over 2,400 worry-free auto-entrepreneurs."
+    },
+    "nav": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "about": "About",
+      "contact": "Contact",
+      "start": "Get started"
     }
+  },
+  "Pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the plan that fits your needs",
+    "description": "Simple and transparent pricing. No hidden fees. Cancel anytime.",
+    "faq": {
+      "title": "Pricing questions",
+      "q1": {
+        "question": "Can I change plans?",
+        "answer": "Yes, you can upgrade or downgrade at any time. Changes take effect immediately."
+      },
+      "q2": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept all major credit cards (Visa, Mastercard, Amex) via Stripe. No bank transfer."
+      }
+    }
+  },
+  "Features": {
+    "title": "Features",
+    "subtitle": "All tools to manage your auto-entrepreneur business",
+    "description": "Séra combines everything you need to stay compliant with French tax regulations and focus on your business.",
+    "cfe": {
+      "title": "Accurate CFE calculator",
+      "description": "Estimate your Business Property Tax (CFE) by commune with official 2026 rates. Compare rates by city, simulate scenarios, and plan your budget.",
+      "feature1": "36,000+ communes indexed",
+      "feature2": "Real-time official rates",
+      "feature3": "Multi-location comparison"
+    },
+    "tva": {
+      "title": "Intelligent VAT monitoring",
+      "description": "Monitor your revenue in real-time and receive alerts before crossing VAT thresholds. Avoid unpleasant surprises and prepare your transition.",
+      "feature1": "Automatic threshold tracking",
+      "feature2": "Alerts at 90%, 95%, 100%",
+      "feature3": "Transition simulations"
+    },
+    "urssaf": {
+      "title": "URSSAF provisions",
+      "description": "Know exactly how much to set aside each month for your social contributions. Optimized calculations based on ACRE, BIC/BNC regime, and your real revenue.",
+      "feature1": "Automated calculations",
+      "feature2": "ACRE period tracking",
+      "feature3": "Revenue forecasts"
+    },
+    "calendar": {
+      "title": "Unified tax calendar",
+      "description": "Never miss a deadline. All your tax obligations in one calendar with smart reminders via email and SMS.",
+      "feature1": "Personalized deadlines",
+      "feature2": "Email + SMS reminders",
+      "feature3": "ICS export for your calendar"
+    }
+  },
+  "About": {
+    "title": "About Séra",
+    "subtitle": "Our mission: make taxation accessible to all French entrepreneurs",
+    "story": {
+      "title": "Our story",
+      "p1": "Séra was born in 2024 from a simple observation: thousands of auto-entrepreneurs waste valuable time calculating their taxes, fearing mistakes, and navigating administrative complexity.",
+      "p2": "As former auto-entrepreneurs ourselves, we experienced the stress of the first CFE, confusion about VAT thresholds, and anxiety before each URSSAF declaration.",
+      "p3": "We decided to build the tool we wish we had: simple, accurate, and focused on peace of mind."
+    },
+    "mission": {
+      "title": "Our mission",
+      "description": "Democratize access to quality tax tools for French independents. Every auto-entrepreneur deserves professional software without needing an accounting degree or paying hundreds of euros per month."
+    },
+    "values": {
+      "title": "Our values",
+      "precision": {
+        "title": "Precision",
+        "description": "We use official data and rigorously test every calculation. No approximations with your taxes."
+      },
+      "transparency": {
+        "title": "Transparency",
+        "description": "No hidden fees, no dark patterns. What you see is what you pay."
+      },
+      "simplicity": {
+        "title": "Simplicity",
+        "description": "Tax complexity shouldn't be yours. We handle the complexity so you can focus on your business."
+      }
+    },
+    "team": {
+      "title": "The team",
+      "description": "Séra is developed by a small team of engineers and tax experts based in Paris. We're building a sustainable product, not seeking explosive growth at all costs."
+    }
+  },
+  "Contact": {
+    "title": "Contact",
+    "subtitle": "A question? A suggestion? We're here.",
+    "description": "We respond to all messages within 24 hours (weekdays).",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "success": "Message sent! We'll respond within 24 hours.",
+      "error": "An error occurred. Please try again."
+    },
+    "faq": {
+      "title": "Before contacting us",
+      "description": "Check if your question is already answered in our FAQ."
+    },
+    "support": {
+      "title": "Technical support",
+      "email": "support@sera.fr",
+      "description": "For technical issues or bugs"
+    },
+    "sales": {
+      "title": "Sales & partnerships",
+      "email": "hello@sera.fr",
+      "description": "For business inquiries"
+    }
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "badge": "Dashboard",
+    "statusBadge": "Account in order",
+    "greeting": "Hello, {name}",
+    "subtitle": "Here's the status of your micro-business for Q1 2026.",
+    "export": "Export",
+    "addRevenue": "Add revenue",
+    "revenue": {
+      "title": "Revenue (trailing 12 months)",
+      "trend": "+{percent}% vs {year}"
+    },
+    "cfe": {
+      "title": "CFE Tax {year}",
+      "estimated": "ESTIMATED",
+      "location": "Location: {city}",
+      "action": "Adjust city"
+    },
+    "tva": {
+      "title": "VAT Radar",
+      "status": "Below threshold",
+      "threshold": "Threshold: {amount}",
+      "remaining": "You have {amount} remaining before VAT liability."
+    },
+    "deadlines": {
+      "title": "Upcoming deadlines",
+      "urssaf": "URSSAF Declaration",
+      "urgent": "Urgent • D-{days}"
+    },
+    "export": {
+      "title": "Generate my Ledger",
+      "description": "Instantly download your compliant accounting records for {year}.",
+      "action": "Export as PDF/Excel"
+    },
+    "footer": {
+      "security": "Data encrypted to banking standards",
+      "support": "Need help? Contact our 24/7 expert support"
+    }
+  },
+  "Footer": {
+    "description": "The smart platform that simplifies taxation for French independents. Security, accuracy, and peace of mind.",
+    "product": {
+      "title": "Product",
+      "features": "Features",
+      "tvaCfe": "VAT & CFE",
+      "pricing": "Pricing"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About",
+      "blog": "Blog",
+      "contact": "Contact",
+      "support": "Support"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "gdpr": "GDPR"
+    },
+    "copyright": "© {year} Séra Technologies SAS",
+    "status": "Services operational",
+    "tagline": "Made in Paris with rigor"
+  },
+  "Common": {
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  }
 }

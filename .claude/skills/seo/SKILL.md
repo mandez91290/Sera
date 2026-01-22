@@ -1,3 +1,8 @@
+---
+name: seo
+description: SEO optimization for Next.js including metadata API, structured data (JSON-LD), Core Web Vitals, French keyword targeting, sitemaps, robots.txt, image/font optimization, and performance monitoring
+---
+
 # SEO Skills
 
 > Next.js SEO optimization for French market

@@ -10,10 +10,10 @@ export function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-20">
         <div className="col-span-2 lg:col-span-2 space-y-8">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 bg-indigo-500 rounded-lg flex items-center justify-center text-white font-bold">
-              S
+            <div className="w-8 h-8 bg-emerald-500 rounded-lg flex items-center justify-center text-white font-bold">
+              V
             </div>
-            <span className="text-xl font-bold tracking-tight">Séra</span>
+            <span className="text-xl font-bold tracking-tight">VSME-Easy</span>
           </div>
           <p className="text-slate-400 max-w-sm font-medium leading-relaxed">
             {t('description')}
@@ -31,14 +31,14 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <a href="#features" className="hover:text-white transition-colors">
-                {t('product.tvaCfe')}
-              </a>
-            </li>
-            <li>
               <Link href="/pricing" className="hover:text-white transition-colors">
                 {t('product.pricing')}
               </Link>
+            </li>
+            <li>
+              <a href="#" className="hover:text-white transition-colors">
+                {t('product.vsmeGuide')}
+              </a>
             </li>
           </ul>
         </div>
@@ -54,14 +54,14 @@ export function Footer() {
               </Link>
             </li>
             <li>
-              <a href="#" className="hover:text-white transition-colors">
-                {t('company.blog')}
-              </a>
-            </li>
-            <li>
               <Link href="/contact" className="hover:text-white transition-colors">
                 {t('company.contact')}
               </Link>
+            </li>
+            <li>
+              <a href="#" className="hover:text-white transition-colors">
+                {t('company.support')}
+              </a>
             </li>
           </ul>
         </div>

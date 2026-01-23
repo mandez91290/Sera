@@ -18,27 +18,28 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sera.fr'),
+  metadataBase: new URL('https://vsme-easy.fr'),
   title: {
-    default: 'Séra - Gestion fiscale simplifiée pour auto-entrepreneurs',
-    template: '%s | Séra',
+    default: 'VSME-Easy - Reporting ESG simplifié pour PME françaises',
+    template: '%s | VSME-Easy',
   },
   description:
-    "Calculez votre CFE, suivez vos échéances URSSAF et gérez vos déclarations en toute sérénité. L'application qui simplifie la vie des auto-entrepreneurs.",
+    "Répondez une fois, exportez partout. Complétez votre reporting VSME et générez des rapports professionnels pour EcoVadis, banques et donneurs d'ordre. L'outil qui simplifie la durabilité des PME.",
   keywords: [
-    'CFE',
-    'auto-entrepreneur',
-    'URSSAF',
-    'déclaration',
-    'micro-entreprise',
-    'impôts',
-    'TVA',
-    'ACRE',
-    'cotisations',
+    'VSME',
+    'ESG',
+    'RSE',
+    'PME',
+    'reporting durabilité',
+    'bilan carbone',
+    'EcoVadis',
+    'CSRD',
+    'émissions GES',
+    'développement durable',
   ],
-  authors: [{ name: 'Séra' }],
-  creator: 'Séra',
-  publisher: 'Séra',
+  authors: [{ name: 'VSME-Easy' }],
+  creator: 'VSME-Easy',
+  publisher: 'VSME-Easy',
   formatDetection: {
     email: false,
     telephone: false,
@@ -46,23 +47,23 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
-    url: 'https://sera.fr',
-    siteName: 'Séra',
-    title: 'Séra - Gestion fiscale pour auto-entrepreneurs',
-    description: 'Simplifiez votre gestion CFE et déclarations URSSAF',
+    url: 'https://vsme-easy.fr',
+    siteName: 'VSME-Easy',
+    title: 'VSME-Easy - Reporting ESG pour PME',
+    description: 'Répondez une fois, exportez partout. Votre rapport VSME professionnel en moins de 2 heures.',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Séra - Gestion fiscale simplifiée',
+        alt: 'VSME-Easy - Reporting ESG simplifié',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Séra - Gestion fiscale pour auto-entrepreneurs',
-    description: 'Simplifiez votre gestion CFE et déclarations URSSAF',
+    title: 'VSME-Easy - Reporting ESG pour PME',
+    description: 'Répondez une fois, exportez partout. Votre rapport VSME professionnel.',
     images: ['/og-image.png'],
   },
   robots: {
@@ -77,10 +78,10 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://sera.fr',
+    canonical: 'https://vsme-easy.fr',
     languages: {
-      'fr-FR': 'https://sera.fr',
-      en: 'https://sera.fr/en',
+      'fr-FR': 'https://vsme-easy.fr',
+      en: 'https://vsme-easy.fr/en',
     },
   },
 };

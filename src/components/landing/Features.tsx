@@ -1,26 +1,26 @@
 import { useTranslations } from 'next-intl';
-import { Calculator, Bell, BarChart3 } from 'lucide-react';
+import { ClipboardList, Leaf, FileOutput } from 'lucide-react';
 
 export function Features() {
   const t = useTranslations('Landing.features');
 
   const features = [
     {
-      icon: Calculator,
-      title: t('cfe.title'),
-      description: t('cfe.description'),
+      icon: ClipboardList,
+      title: t('vsme.title'),
+      description: t('vsme.description'),
       color: 'bg-indigo-50 text-indigo-600',
     },
     {
-      icon: Bell,
-      title: t('tva.title'),
-      description: t('tva.description'),
+      icon: Leaf,
+      title: t('emissions.title'),
+      description: t('emissions.description'),
       color: 'bg-emerald-50 text-emerald-600',
     },
     {
-      icon: BarChart3,
-      title: t('urssaf.title'),
-      description: t('urssaf.description'),
+      icon: FileOutput,
+      title: t('export.title'),
+      description: t('export.description'),
       color: 'bg-amber-50 text-amber-600',
     },
   ];

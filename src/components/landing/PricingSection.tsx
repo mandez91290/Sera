@@ -22,37 +22,36 @@ export function PricingSection() {
       ],
     },
     {
-      name: t('pro.name'),
-      price: t('pro.price'),
-      period: t('pro.period'),
-      description: t('pro.description'),
-      cta: t('pro.cta'),
-      badge: t('pro.badge'),
+      name: t('starter.name'),
+      price: t('starter.price'),
+      period: t('starter.period'),
+      description: t('starter.description'),
+      cta: t('starter.cta'),
+      badge: t('starter.badge'),
       popular: true,
       features: [
-        t('pro.features.1'),
-        t('pro.features.2'),
-        t('pro.features.3'),
-        t('pro.features.4'),
-        t('pro.features.5'),
-        t('pro.features.6'),
-        t('pro.features.7'),
+        t('starter.features.1'),
+        t('starter.features.2'),
+        t('starter.features.3'),
+        t('starter.features.4'),
+        t('starter.features.5'),
+        t('starter.features.6'),
       ],
     },
     {
-      name: t('expert.name'),
-      price: t('expert.price'),
-      period: t('expert.period'),
-      description: t('expert.description'),
-      cta: t('expert.cta'),
+      name: t('growth.name'),
+      price: t('growth.price'),
+      period: t('growth.period'),
+      description: t('growth.description'),
+      cta: t('growth.cta'),
       features: [
-        t('expert.features.1'),
-        t('expert.features.2'),
-        t('expert.features.3'),
-        t('expert.features.4'),
-        t('expert.features.5'),
-        t('expert.features.6'),
-        t('expert.features.7'),
+        t('growth.features.1'),
+        t('growth.features.2'),
+        t('growth.features.3'),
+        t('growth.features.4'),
+        t('growth.features.5'),
+        t('growth.features.6'),
+        t('growth.features.7'),
       ],
     },
   ];
@@ -61,7 +60,7 @@ export function PricingSection() {
     <section id="pricing" className="py-24 px-6 bg-slate-50">
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-sm font-bold text-indigo-600 uppercase tracking-[0.2em]">
+          <h2 className="text-sm font-bold text-emerald-600 uppercase tracking-[0.2em]">
             {t('heading')}
           </h2>
           <h3 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
@@ -76,12 +75,12 @@ export function PricingSection() {
               key={i}
               className={`relative rounded-3xl p-8 transition-all ${
                 plan.popular
-                  ? 'bg-indigo-600 text-white scale-105 saas-shadow-lg'
+                  ? 'bg-emerald-600 text-white scale-105 saas-shadow-lg'
                   : 'bg-white border border-slate-200 hover:saas-shadow-md'
               }`}
             >
               {plan.badge && (
-                <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-500 text-white border-none">
+                <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-amber-500 text-white border-none">
                   {plan.badge}
                 </Badge>
               )}
@@ -90,7 +89,7 @@ export function PricingSection() {
                 <div>
                   <h4
                     className={`text-sm font-bold uppercase tracking-widest ${
-                      plan.popular ? 'text-indigo-200' : 'text-slate-400'
+                      plan.popular ? 'text-emerald-200' : 'text-slate-400'
                     }`}
                   >
                     {plan.name}
@@ -99,7 +98,7 @@ export function PricingSection() {
                     <span className="text-5xl font-black">{plan.price}</span>
                     <span
                       className={`text-sm font-semibold ${
-                        plan.popular ? 'text-indigo-200' : 'text-slate-400'
+                        plan.popular ? 'text-emerald-200' : 'text-slate-400'
                       }`}
                     >
                       {plan.period}
@@ -107,7 +106,7 @@ export function PricingSection() {
                   </div>
                   <p
                     className={`mt-3 text-sm font-medium ${
-                      plan.popular ? 'text-indigo-100' : 'text-slate-500'
+                      plan.popular ? 'text-emerald-100' : 'text-slate-500'
                     }`}
                   >
                     {plan.description}
@@ -117,8 +116,8 @@ export function PricingSection() {
                 <Button
                   className={`w-full h-12 rounded-xl font-bold transition-all ${
                     plan.popular
-                      ? 'bg-white text-indigo-600 hover:bg-indigo-50'
-                      : 'bg-indigo-600 hover:bg-indigo-700 text-white'
+                      ? 'bg-white text-emerald-600 hover:bg-emerald-50'
+                      : 'bg-emerald-600 hover:bg-emerald-700 text-white'
                   }`}
                 >
                   {plan.cta}

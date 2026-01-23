@@ -1,24 +1,24 @@
 import { useTranslations } from 'next-intl';
-import { Zap, Bell, FileDown, HeadphonesIcon } from 'lucide-react';
+import { Clock, Award, RefreshCw, HeadphonesIcon } from 'lucide-react';
 
 export function Benefits() {
   const t = useTranslations('Landing.benefits');
 
   const benefits = [
     {
-      icon: Zap,
-      title: t('automation.title'),
-      description: t('automation.description'),
+      icon: Clock,
+      title: t('time.title'),
+      description: t('time.description'),
     },
     {
-      icon: Bell,
-      title: t('alerts.title'),
-      description: t('alerts.description'),
+      icon: Award,
+      title: t('quality.title'),
+      description: t('quality.description'),
     },
     {
-      icon: FileDown,
-      title: t('export.title'),
-      description: t('export.description'),
+      icon: RefreshCw,
+      title: t('updates.title'),
+      description: t('updates.description'),
     },
     {
       icon: HeadphonesIcon,

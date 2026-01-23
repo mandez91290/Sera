@@ -1,384 +1,558 @@
 {
   "Landing": {
-    "title": "Séra - Votre sérénité fiscale",
+    "title": "VSME-Easy - Votre reporting ESG simplifié",
     "hero": {
-      "badge": "Pilotage fiscal nouvelle génération",
-      "title": "Gérez votre fiscalité en toute",
-      "titleHighlight": "sérénité",
-      "subtitle": "Séra anticipe vos taxes, surveille vos seuils de TVA et calcule vos cotisations URSSAF en temps réel. Libérez-vous de la charge mentale administrative.",
+      "badge": "Conforme VSME Basic Module (EFRAG 2025)",
+      "title": "Répondez une fois,",
+      "titleHighlight": "exportez partout",
+      "subtitle": "Complétez votre reporting VSME en moins de 2 heures et générez des rapports professionnels pour EcoVadis, vos banques et donneurs d'ordre. L'outil qui simplifie la durabilité des PME.",
       "ctaPrimary": "Commencer gratuitement",
-      "ctaSecondary": "Voir la démo",
-      "metric1Value": "99.9%",
-      "metric1Label": "Précision fiscale",
-      "metric2Value": "0€",
-      "metric2Label": "Pénalités payées",
-      "trustBadge": "Statut Certifié",
-      "trustDescription": "Vos données sont chiffrées et conformes aux normes RGPD françaises."
+      "ctaSecondary": "Voir un exemple de rapport",
+      "metric1Value": "< 2h",
+      "metric1Label": "Pour un rapport complet",
+      "metric2Value": "5 000€",
+      "metric2Label": "Économisés vs consultant",
+      "trustBadge": "RGPD Conforme",
+      "trustDescription": "Données hébergées en France, conformes aux normes européennes."
     },
     "features": {
       "heading": "Fonctionnalités Clés",
-      "title": "Tout pour piloter votre activité d'indépendant.",
-      "subtitle": "Conçu spécifiquement pour les micro-entrepreneurs français.",
-      "cfe": {
-        "title": "Calculateur CFE précise",
-        "description": "Estimez votre Cotisation Foncière des Entreprises selon votre localité exacte."
+      "title": "Tout pour votre reporting de durabilité.",
+      "subtitle": "Conçu pour les PME françaises soumises aux exigences ESG de leurs clients et partenaires.",
+      "vsme": {
+        "title": "Questionnaire VSME guidé",
+        "description": "Répondez aux 11 modules du VSME Basic avec des explications en français et des exemples concrets."
       },
-      "tva": {
-        "title": "Alertes Seuils TVA",
-        "description": "Anticipez le passage à la TVA grâce à nos notifications basées sur vos encaissements."
+      "emissions": {
+        "title": "Calcul automatique GES",
+        "description": "Calculez vos émissions Scope 1 et 2 avec les facteurs ADEME officiels. Résultats en tCO2e."
       },
-      "urssaf": {
-        "title": "Provision Cotisations",
-        "description": "Visualisez exactement le montant à mettre de côté pour vos échéances URSSAF."
+      "export": {
+        "title": "Export multi-formats",
+        "description": "Générez un PDF professionnel, exportez en Excel ou préparez vos réponses EcoVadis."
       }
     },
     "howItWorks": {
       "heading": "Comment ça marche",
-      "title": "Simplifiez votre gestion fiscale en 3 étapes",
+      "title": "De la saisie au rapport en 3 étapes",
       "step1": {
-        "title": "Créez votre compte",
-        "description": "Inscrivez-vous en 2 minutes. Aucune carte bancaire requise pour commencer."
+        "title": "Créez votre profil entreprise",
+        "description": "Renseignez vos informations (SIRET, secteur, effectifs, sites) en quelques minutes."
       },
       "step2": {
-        "title": "Renseignez votre activité",
-        "description": "Indiquez votre commune, votre régime fiscal et votre chiffre d'affaires prévisionnel."
+        "title": "Complétez le questionnaire",
+        "description": "Répondez aux 11 sections du VSME Basic (B1-B11) à votre rythme avec sauvegarde automatique."
       },
       "step3": {
-        "title": "Restez serein",
-        "description": "Séra calcule vos obligations, vous alerte des échéances et optimise vos provisions."
+        "title": "Générez vos rapports",
+        "description": "Téléchargez un PDF professionnel prêt à partager avec vos clients et partenaires financiers."
       }
     },
     "benefits": {
-      "heading": "Pourquoi Séra",
-      "title": "L'application qui s'adapte à votre rythme",
-      "automation": {
-        "title": "Automatisation intelligente",
-        "description": "Séra surveille en continu vos seuils de TVA, calcule vos cotisations et anticipe vos échéances. Concentrez-vous sur votre activité, pas sur la paperasse."
+      "heading": "Pourquoi VSME-Easy",
+      "title": "Le reporting ESG accessible à toutes les PME",
+      "time": {
+        "title": "Gain de temps considérable",
+        "description": "Fini les tableaux Excel complexes. Notre interface guidée vous accompagne pas à pas. Rapport complet en moins de 2 heures."
       },
-      "alerts": {
-        "title": "Alertes personnalisées",
-        "description": "Recevez des notifications push et email avant chaque échéance importante. Plus jamais de pénalité de retard."
+      "quality": {
+        "title": "Qualité professionnelle",
+        "description": "Vos rapports ont l'allure d'un travail de consultant à 5 000€. Design soigné, données structurées, conformité VSME."
       },
-      "export": {
-        "title": "Exports conformes",
-        "description": "Générez instantanément vos registres comptables et déclarations au format attendu par l'administration fiscale."
+      "updates": {
+        "title": "Toujours à jour",
+        "description": "Facteurs d'émission ADEME actualisés, conformité EFRAG vérifiée. Vous restez conforme sans effort."
       },
       "support": {
         "title": "Support expert",
-        "description": "Notre équipe de conseillers fiscaux répond à toutes vos questions en moins de 2 heures, 7j/7."
+        "description": "Notre équipe spécialisée ESG répond à vos questions et vous aide à comprendre les exigences réglementaires."
       }
     },
     "pricing": {
       "heading": "Tarifs",
-      "title": "Un prix juste pour tous les indépendants",
-      "subtitle": "Sans engagement • Résiliable à tout moment • Essai gratuit 30 jours",
+      "title": "Un prix adapté à chaque PME",
+      "subtitle": "Sans engagement • Rapport aperçu gratuit • Paiement sécurisé",
       "free": {
-        "name": "Gratuit",
+        "name": "Découverte",
         "price": "0€",
         "period": "pour toujours",
-        "description": "Pour découvrir Séra",
+        "description": "Pour évaluer vos besoins",
         "cta": "Commencer gratuitement",
         "features": {
-          "1": "Calculateur CFE",
-          "2": "Suivi des échéances URSSAF",
-          "3": "Alertes seuils TVA",
-          "4": "1 déclaration par mois",
+          "1": "Questionnaire VSME complet",
+          "2": "Calcul des émissions GES",
+          "3": "Aperçu du rapport (filigrané)",
+          "4": "Sauvegarde des données",
           "5": "Support par email"
         }
       },
-      "pro": {
-        "name": "Pro",
-        "price": "4,90€",
+      "starter": {
+        "name": "Starter",
+        "price": "49€",
         "period": "par mois",
-        "description": "Pour les indépendants actifs",
-        "cta": "Essayer 30 jours gratuits",
+        "yearlyPrice": "490€/an",
+        "description": "Pour les PME qui débutent",
+        "cta": "Choisir Starter",
         "badge": "Populaire",
         "features": {
-          "1": "Tout du plan Gratuit",
-          "2": "Déclarations illimitées",
-          "3": "Export Grand Livre PDF/Excel",
-          "4": "Calcul ACRE automatique",
-          "5": "Provision cotisations URSSAF",
-          "6": "Alertes push personnalisées",
-          "7": "Support prioritaire 24/7"
+          "1": "Tout du plan Découverte",
+          "2": "Export PDF sans filigrane",
+          "3": "Export Excel des données",
+          "4": "1 rapport par an",
+          "5": "Guide de préparation EcoVadis",
+          "6": "Support prioritaire"
         }
       },
-      "expert": {
-        "name": "Expert",
-        "price": "9,90€",
+      "growth": {
+        "name": "Growth",
+        "price": "99€",
         "period": "par mois",
-        "description": "Pour optimiser votre fiscalité",
-        "cta": "Essayer 30 jours gratuits",
+        "yearlyPrice": "990€/an",
+        "description": "Pour les entreprises en croissance",
+        "cta": "Choisir Growth",
         "features": {
-          "1": "Tout du plan Pro",
-          "2": "Simulation fiscale annuelle",
-          "3": "Conseils personnalisés",
-          "4": "Optimisation CFE multi-sites",
-          "5": "Export comptable automatique",
-          "6": "Intégration comptable",
-          "7": "Accompagnement dédié"
+          "1": "Tout du plan Starter",
+          "2": "Rapports illimités",
+          "3": "Logo personnalisé sur rapports",
+          "4": "Comparaison année précédente",
+          "5": "Export XBRL (bientôt)",
+          "6": "Support dédié",
+          "7": "Formation incluse"
         }
       }
     },
     "faq": {
       "heading": "Questions fréquentes",
-      "title": "Tout ce que vous devez savoir",
+      "title": "Tout ce que vous devez savoir sur le VSME",
       "q1": {
-        "question": "Dois-je fournir mes identifiants bancaires ?",
-        "answer": "Non, Séra ne demande jamais vos identifiants bancaires. Vous saisissez manuellement votre chiffre d'affaires, et nous calculons vos obligations fiscales. Aucune connexion bancaire requise."
+        "question": "Qu'est-ce que le VSME exactement ?",
+        "answer": "Le VSME (Voluntary Sustainability Reporting Standard for non-listed SMEs) est une norme européenne développée par l'EFRAG. Elle permet aux PME non cotées de reporter leur performance ESG de manière simplifiée et standardisée. C'est une version allégée de la CSRD, adaptée aux petites structures."
       },
       "q2": {
-        "question": "Comment Séra calcule ma CFE ?",
-        "answer": "Nous utilisons les taux officiels de votre commune, actualisés chaque année. Le calcul prend en compte votre code postal, votre activité et votre chiffre d'affaires pour une estimation au plus proche de la réalité."
+        "question": "Suis-je obligé de faire un rapport VSME ?",
+        "answer": "Le VSME est volontaire, mais devient indispensable si vos clients ou partenaires financiers (banques, donneurs d'ordre) vous demandent des données ESG. C'est le cas de plus en plus de PME fournisseuses de grands groupes soumis à la CSRD."
       },
       "q3": {
-        "question": "Puis-je annuler mon abonnement à tout moment ?",
-        "answer": "Oui, absolument. Sans engagement, sans frais de résiliation. Vous pouvez annuler en 1 clic depuis votre espace personnel. Vos données restent accessibles pendant 90 jours après résiliation."
+        "question": "Comment calculez-vous mes émissions de CO2 ?",
+        "answer": "Nous utilisons les facteurs d'émission officiels de la Base Carbone® de l'ADEME (Agence de la transition écologique). Vous saisissez vos consommations (électricité, gaz, carburant...) et nous calculons automatiquement vos émissions en tonnes de CO2 équivalent."
       },
       "q4": {
         "question": "Mes données sont-elles sécurisées ?",
-        "answer": "Vos données sont hébergées en France, chiffrées avec les standards bancaires (AES-256) et jamais partagées. Nous sommes 100% conformes RGPD et certifiés ISO 27001."
+        "answer": "Oui, vos données sont hébergées en France sur des serveurs certifiés, chiffrées avec les standards bancaires et jamais partagées. Nous sommes 100% conformes RGPD."
       },
       "q5": {
-        "question": "Que se passe-t-il si je dépasse le seuil de TVA ?",
-        "answer": "Séra vous alerte dès 80% du seuil franchi. Nous vous expliquons les démarches à suivre et vous accompagnons dans votre passage au régime réel de TVA si nécessaire."
+        "question": "Puis-je utiliser ce rapport pour EcoVadis ?",
+        "answer": "Absolument ! VSME-Easy génère un guide de préparation qui mappe vos réponses VSME vers les questions EcoVadis. Vous gagnez un temps précieux lors de votre évaluation EcoVadis."
       },
       "q6": {
-        "question": "Séra remplace-t-il mon comptable ?",
-        "answer": "Non, Séra est un outil d'aide à la gestion fiscale. Pour les auto-entrepreneurs en régime micro, un comptable n'est pas obligatoire. Séra vous aide à respecter vos obligations déclaratives et fiscales au quotidien."
+        "question": "Combien de temps pour compléter le questionnaire ?",
+        "answer": "En moyenne, nos utilisateurs complètent le questionnaire VSME en 1h30 à 2h, selon la disponibilité de leurs données (factures énergie, données RH...). Vous pouvez sauvegarder et reprendre à tout moment."
       }
     },
     "testimonials": {
       "heading": "Témoignages",
-      "title": "Ils ont retrouvé leur sérénité avec Séra",
+      "title": "Ils ont simplifié leur reporting ESG avec VSME-Easy",
       "t1": {
-        "quote": "Avant Séra, je stressais à chaque fin de mois. Maintenant, je sais exactement combien mettre de côté pour l'URSSAF. C'est un soulagement énorme.",
-        "author": "Marie L.",
-        "role": "Graphiste freelance"
+        "quote": "Notre client Stellantis nous demandait un rapport ESG. Grâce à VSME-Easy, j'ai pu le produire en un après-midi. Le PDF généré était plus professionnel que ce que j'aurais pu faire seule.",
+        "author": "Marie D.",
+        "role": "Office Manager, PME industrielle (35 salariés)"
       },
       "t2": {
-        "quote": "L'alerte TVA m'a sauvé la mise ! J'allais dépasser le seuil sans m'en rendre compte. Séra m'a prévenu 2 mois avant. Hyper réactif.",
-        "author": "Thomas D.",
-        "role": "Développeur web"
+        "quote": "La banque conditionnait notre crédit à des données ESG. VSME-Easy m'a permis de leur fournir un rapport structuré rapidement. L'interface est vraiment pensée pour les non-experts.",
+        "author": "Thomas L.",
+        "role": "CEO, Société de conseil (22 salariés)"
       },
       "t3": {
-        "quote": "Je recommande à tous mes collègues indépendants. Le calcul CFE est ultra précis, j'ai pu provisionner le bon montant dès janvier.",
-        "author": "Sophie M.",
-        "role": "Consultante marketing"
+        "quote": "J'avais peur de me perdre dans les normes européennes. Le questionnaire guidé et les exemples m'ont fait gagner un temps fou. Je recommande à tous les fournisseurs de grands groupes.",
+        "author": "Sophie R.",
+        "role": "Directrice Administrative, Fabricant (48 salariés)"
       }
     },
     "cta": {
-      "title": "Prêt à simplifier votre gestion fiscale ?",
-      "subtitle": "Rejoignez 2 400+ auto-entrepreneurs qui ont choisi la sérénité.",
-      "button": "Commencer gratuitement",
-      "note": "Aucune carte bancaire requise • Configuration en 2 minutes"
+      "title": "Prêt à simplifier votre reporting ESG ?",
+      "subtitle": "Rejoignez les PME françaises qui répondent aux exigences de durabilité sans complexité.",
+      "button": "Créer mon rapport VSME",
+      "note": "Aucune carte bancaire requise • Questionnaire complet gratuit"
     },
     "social": {
-      "title": "Ils utilisent Séra au quotidien.",
-      "subtitle": "Rejoignez plus de 2,400 auto-entrepreneurs sereins."
+      "title": "La norme VSME adoptée par les PME françaises.",
+      "subtitle": "Conforme aux exigences de vos clients et partenaires financiers."
     },
     "nav": {
       "features": "Fonctionnalités",
       "pricing": "Tarifs",
       "about": "À propos",
       "contact": "Contact",
-      "start": "Démarrer"
+      "start": "Commencer",
+      "login": "Connexion"
     }
   },
   "Pricing": {
     "title": "Tarifs",
-    "subtitle": "Choisissez le plan qui correspond à vos besoins",
+    "subtitle": "Choisissez le plan adapté à vos besoins de reporting ESG",
     "billing": {
       "monthly": "Mensuel",
       "annual": "Annuel",
-      "save": "Économisez 20%"
+      "save": "2 mois offerts"
     },
     "guarantee": {
-      "title": "Garantie satisfait ou remboursé",
-      "description": "Essayez Séra sans risque pendant 30 jours. Si vous n'êtes pas satisfait, nous vous remboursons intégralement."
+      "title": "Satisfait ou remboursé",
+      "description": "Essayez VSME-Easy sans risque. Si le premier rapport ne répond pas à vos attentes, nous vous remboursons intégralement."
     },
     "faq": {
       "title": "Questions sur les tarifs",
       "q1": {
-        "question": "Puis-je changer de plan à tout moment ?",
-        "answer": "Oui, vous pouvez upgrader ou downgrader votre plan à tout moment. Le changement est immédiat et le montant est proratisé."
+        "question": "Puis-je tester avant de payer ?",
+        "answer": "Oui, le plan Découverte est 100% gratuit. Vous pouvez compléter tout le questionnaire et voir un aperçu de votre rapport avant de passer à un plan payant."
       },
       "q2": {
         "question": "Quels moyens de paiement acceptez-vous ?",
-        "answer": "Nous acceptons les cartes bancaires (Visa, Mastercard, American Express) et les virements SEPA."
+        "answer": "Nous acceptons les cartes bancaires (Visa, Mastercard) et les virements SEPA. Facturation conforme avec TVA française."
       },
       "q3": {
-        "question": "Y a-t-il des frais cachés ?",
-        "answer": "Non, aucun frais caché. Le prix affiché est le prix que vous payez, point final."
+        "question": "Puis-je annuler à tout moment ?",
+        "answer": "Oui, sans engagement. Vous conservez l'accès à vos rapports générés même après résiliation."
       }
     }
   },
   "Features": {
     "title": "Fonctionnalités",
-    "subtitle": "Tout ce dont vous avez besoin pour gérer votre fiscalité",
-    "cfe": {
-      "title": "Calculateur CFE intelligent",
-      "description": "Estimez précisément votre Cotisation Foncière des Entreprises en fonction de votre commune et de votre activité.",
+    "subtitle": "Tout ce qu'il faut pour votre reporting de durabilité",
+    "vsme": {
+      "title": "Questionnaire VSME complet",
+      "description": "Les 11 modules du VSME Basic (B1 à B11) avec une interface intuitive et des aides contextuelles.",
       "features": {
-        "1": "Base de données de 35 000+ communes",
-        "2": "Taux actualisés chaque année",
-        "3": "Calcul personnalisé selon votre activité",
-        "4": "Historique et évolution"
+        "1": "Modules B1 à B11 couverts",
+        "2": "Explications en français",
+        "3": "Exemples pour chaque question",
+        "4": "Sauvegarde automatique"
       }
     },
-    "tva": {
-      "title": "Surveillance des seuils TVA",
-      "description": "Ne franchissez plus jamais un seuil de TVA par surprise. Séra vous alerte en temps réel.",
+    "emissions": {
+      "title": "Calculateur d'émissions GES",
+      "description": "Calculez automatiquement vos émissions Scope 1 et Scope 2 selon le GHG Protocol.",
       "features": {
-        "1": "Suivi du CA en temps réel",
-        "2": "Alertes à 80% et 90% du seuil",
-        "3": "Projection sur 12 mois",
-        "4": "Guide de passage à la TVA"
+        "1": "Facteurs ADEME officiels",
+        "2": "Scope 1 : combustion directe",
+        "3": "Scope 2 : électricité achetée",
+        "4": "Résultats en tCO2 équivalent"
       }
     },
-    "urssaf": {
-      "title": "Gestion URSSAF complète",
-      "description": "Calculez vos cotisations, provisionnez les bons montants et ne ratez plus jamais une échéance.",
+    "export": {
+      "title": "Export professionnel",
+      "description": "Générez des rapports prêts à partager avec vos parties prenantes.",
       "features": {
-        "1": "Calcul des cotisations en temps réel",
-        "2": "Calendrier des échéances",
-        "3": "Montants à provisionner",
-        "4": "Historique des déclarations"
+        "1": "PDF professionnel haute qualité",
+        "2": "Export Excel des données brutes",
+        "3": "Logo personnalisable (Growth)",
+        "4": "Guide de préparation EcoVadis"
       }
     }
   },
   "About": {
-    "title": "À propos de Séra",
+    "title": "À propos de VSME-Easy",
     "hero": {
-      "title": "Notre mission : simplifier la vie des indépendants",
-      "description": "Séra est née d'un constat simple : les auto-entrepreneurs français passent trop de temps à gérer leur fiscalité, et pas assez à développer leur activité."
+      "title": "Rendre le reporting ESG accessible à toutes les PME",
+      "description": "VSME-Easy est né d'un constat : les PME françaises font face à des demandes croissantes de reporting ESG, sans avoir les ressources des grandes entreprises."
     },
     "story": {
-      "title": "Notre histoire",
-      "p1": "En 2025, après avoir accompagné des centaines d'auto-entrepreneurs, nous avons réalisé que les mêmes questions revenaient sans cesse : combien dois-je provisionner pour l'URSSAF ? Vais-je dépasser le seuil de TVA ? Combien vais-je payer de CFE ?",
-      "p2": "Nous avons décidé de créer Séra pour automatiser toutes ces tâches chronophages et stressantes. Une application simple, précise et accessible à tous.",
-      "p3": "Aujourd'hui, plus de 2 400 auto-entrepreneurs utilisent Séra au quotidien pour piloter leur fiscalité en toute sérénité."
+      "title": "Notre mission",
+      "p1": "Avec l'entrée en vigueur de la CSRD, les grandes entreprises européennes doivent reporter leur impact ESG... et demandent les mêmes informations à leurs fournisseurs. Les PME se retrouvent contraintes de répondre à des questionnaires complexes sans accompagnement.",
+      "p2": "VSME-Easy traduit la norme VSME de l'EFRAG en un questionnaire simple, avec des explications claires et des calculs automatisés. Plus besoin d'être expert en développement durable pour produire un rapport professionnel.",
+      "p3": "Notre objectif : qu'aucune PME française ne perde un contrat ou un financement faute de pouvoir fournir des données ESG structurées."
     },
     "values": {
       "title": "Nos valeurs",
-      "transparency": {
-        "title": "Transparence",
-        "description": "Pas de frais cachés, pas de données revendues, pas de mauvaises surprises."
-      },
       "simplicity": {
         "title": "Simplicité",
-        "description": "Une interface claire, des calculs compréhensibles, un parcours fluide."
+        "description": "Des questions claires, des exemples concrets, une interface pensée pour les non-experts."
+      },
+      "conformity": {
+        "title": "Conformité",
+        "description": "Alignement strict avec le VSME Basic Module de l'EFRAG et les facteurs ADEME."
       },
       "security": {
         "title": "Sécurité",
-        "description": "Vos données sont hébergées en France, chiffrées et conformes RGPD."
+        "description": "Données hébergées en France, chiffrement de bout en bout, conformité RGPD."
       },
       "support": {
         "title": "Accompagnement",
-        "description": "Une équipe réactive, compétente et à votre écoute 7j/7."
+        "description": "Une équipe disponible pour vous aider à comprendre les exigences et compléter votre rapport."
       }
     },
     "team": {
       "title": "L'équipe",
-      "description": "Séra est développée par une équipe passionnée de développeurs, designers et conseillers fiscaux basée à Paris."
+      "description": "VSME-Easy est développé par une équipe spécialisée en reporting ESG et en développement logiciel, basée en France."
     },
     "cta": {
-      "title": "Prêt à nous rejoindre ?",
-      "button": "Commencer gratuitement"
+      "title": "Prêt à simplifier votre reporting ESG ?",
+      "button": "Créer mon rapport gratuitement"
     }
   },
   "Contact": {
     "title": "Contactez-nous",
-    "subtitle": "Une question ? Un problème ? Notre équipe vous répond en moins de 2 heures.",
+    "subtitle": "Une question sur le VSME ou votre rapport ? Notre équipe vous répond rapidement.",
     "form": {
       "name": "Nom complet",
       "email": "Adresse email",
+      "company": "Entreprise",
       "subject": "Sujet",
+      "subjectOptions": {
+        "general": "Question générale",
+        "technical": "Problème technique",
+        "vsme": "Question sur le VSME",
+        "pricing": "Question sur les tarifs",
+        "other": "Autre"
+      },
       "message": "Votre message",
       "send": "Envoyer",
-      "success": "Message envoyé avec succès ! Nous vous répondons sous 2 heures.",
+      "success": "Message envoyé ! Nous vous répondons sous 24h.",
       "error": "Une erreur est survenue. Veuillez réessayer."
     },
     "support": {
       "title": "Support",
-      "email": "support@sera.fr",
-      "hours": "Disponible 7j/7 de 8h à 22h"
+      "email": "support@vsme-easy.fr",
+      "hours": "Réponse sous 24h ouvrées"
     },
     "sales": {
       "title": "Commercial",
-      "email": "contact@sera.fr",
+      "email": "contact@vsme-easy.fr",
       "hours": "Du lundi au vendredi, 9h-18h"
     },
     "address": {
       "title": "Adresse",
-      "line1": "Séra Technologies SAS",
-      "line2": "128 rue La Boétie",
-      "line3": "75008 Paris, France"
+      "line1": "VSME-Easy",
+      "line2": "Paris, France",
+      "line3": ""
     }
   },
   "Dashboard": {
     "title": "Tableau de bord",
-    "badge": "Tableau de Bord",
-    "statusBadge": "Dossier en règle",
+    "badge": "Mon espace",
     "greeting": "Bonjour, {name}",
-    "subtitle": "Voici l'état de votre micro-entreprise pour Q1 2026.",
-    "export": "Exporter",
-    "addRevenue": "Ajouter une recette",
-    "revenue": {
-      "title": "Chiffre d'affaires (12 mois glissants)",
-      "trend": "+{percent}% vs {year}"
+    "subtitle": "Gérez vos rapports VSME et suivez votre progression.",
+    "newReport": "Nouveau rapport",
+    "reports": {
+      "title": "Mes rapports",
+      "empty": "Vous n'avez pas encore de rapport. Créez votre premier rapport VSME.",
+      "create": "Créer mon premier rapport"
     },
-    "cfe": {
-      "title": "Cotisation CFE {year}",
-      "estimated": "ESTIMÉ",
-      "location": "Localité : {city}",
-      "action": "Ajuster la ville"
+    "progress": {
+      "title": "Progression",
+      "completed": "{count} sections complétées",
+      "total": "sur {total}"
     },
-    "tva": {
-      "title": "Radar TVA",
-      "status": "Sous le seuil",
-      "threshold": "Seuil : {amount}",
-      "remaining": "Vous avez encore {amount} de marge avant d'être assujetti à la TVA."
+    "company": {
+      "title": "Mon entreprise",
+      "edit": "Modifier le profil",
+      "sites": "Gérer les sites"
     },
-    "deadlines": {
-      "title": "Prochaines échéances",
-      "urssaf": "Déclaration URSSAF",
-      "urgent": "Urgent • J-{days}"
+    "quickActions": {
+      "title": "Actions rapides",
+      "continueReport": "Continuer le rapport",
+      "downloadPdf": "Télécharger PDF",
+      "exportExcel": "Exporter Excel"
     },
-    "export": {
-      "title": "Générer mon Grand Livre",
-      "description": "Téléchargez instantanément vos registres comptables conformes pour {year}.",
-      "action": "Exporter en PDF/Excel"
+    "help": {
+      "title": "Besoin d'aide ?",
+      "guide": "Guide de démarrage",
+      "faq": "Questions fréquentes",
+      "contact": "Contacter le support"
     },
-    "footer": {
-      "security": "Données chiffrées selon les standards bancaires",
-      "support": "Besoin d'aide ? Contactez notre support expert 24/7"
+    "emissions": {
+      "title": "Émissions calculées",
+      "scope1": "Scope 1",
+      "scope2": "Scope 2",
+      "total": "Total",
+      "unit": "tCO2e"
+    }
+  },
+  "Questionnaire": {
+    "title": "Questionnaire VSME",
+    "progress": "Progression",
+    "save": "Enregistrer",
+    "saved": "Enregistré",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "complete": "Terminer",
+    "required": "Obligatoire",
+    "optional": "Optionnel",
+    "help": "Aide",
+    "example": "Exemple",
+    "sections": {
+      "b1": {
+        "title": "B1 - Bases de préparation",
+        "description": "Définissez le périmètre et la méthodologie de votre rapport."
+      },
+      "b2": {
+        "title": "B2 - Pratiques pour la transition",
+        "description": "Décrivez votre stratégie et vos engagements en matière de durabilité."
+      },
+      "b3": {
+        "title": "B3 - Énergie et émissions GES",
+        "description": "Reportez vos consommations énergétiques et calculez vos émissions."
+      },
+      "b4": {
+        "title": "B4 - Pollution",
+        "description": "Identifiez vos sources de pollution et mesures de prévention."
+      },
+      "b5": {
+        "title": "B5 - Biodiversité",
+        "description": "Évaluez votre impact sur les écosystèmes et la biodiversité."
+      },
+      "b6": {
+        "title": "B6 - Eau",
+        "description": "Reportez votre consommation d'eau et sa gestion."
+      },
+      "b7": {
+        "title": "B7 - Économie circulaire",
+        "description": "Décrivez votre gestion des déchets et utilisation des ressources."
+      },
+      "b8": {
+        "title": "B8 - Effectifs",
+        "description": "Présentez la composition de votre effectif."
+      },
+      "b9": {
+        "title": "B9 - Santé et sécurité",
+        "description": "Reportez vos indicateurs de santé et sécurité au travail."
+      },
+      "b10": {
+        "title": "B10 - Rémunération",
+        "description": "Fournissez des informations sur l'équité salariale."
+      },
+      "b11": {
+        "title": "B11 - Gouvernance",
+        "description": "Décrivez votre structure de gouvernance et pratiques éthiques."
+      }
+    }
+  },
+  "Report": {
+    "title": "Rapport",
+    "generate": "Générer le rapport",
+    "download": "Télécharger",
+    "preview": "Aperçu",
+    "watermark": "APERÇU - Version gratuite",
+    "sections": {
+      "summary": "Synthèse",
+      "environment": "Environnement",
+      "social": "Social",
+      "governance": "Gouvernance"
+    }
+  },
+  "Company": {
+    "title": "Profil entreprise",
+    "basicInfo": {
+      "title": "Informations générales",
+      "name": "Raison sociale",
+      "siret": "SIRET",
+      "siren": "SIREN",
+      "legalForm": "Forme juridique",
+      "naf": "Code NAF/APE"
+    },
+    "contact": {
+      "title": "Coordonnées",
+      "address": "Adresse",
+      "city": "Ville",
+      "postalCode": "Code postal",
+      "country": "Pays",
+      "website": "Site web"
+    },
+    "size": {
+      "title": "Taille de l'entreprise",
+      "employees": "Nombre de salariés",
+      "revenue": "Chiffre d'affaires (€)"
+    },
+    "sites": {
+      "title": "Sites",
+      "add": "Ajouter un site",
+      "name": "Nom du site",
+      "type": "Type de site",
+      "surface": "Surface (m²)"
+    },
+    "legalForms": {
+      "SAS": "SAS",
+      "SARL": "SARL",
+      "SA": "SA",
+      "EURL": "EURL",
+      "SNC": "SNC",
+      "AUTO_ENTREPRENEUR": "Auto-entrepreneur",
+      "ASSOCIATION": "Association",
+      "OTHER": "Autre"
+    },
+    "siteTypes": {
+      "OFFICE": "Bureau",
+      "FACTORY": "Usine",
+      "WAREHOUSE": "Entrepôt",
+      "STORE": "Magasin",
+      "MIXED": "Mixte",
+      "OTHER": "Autre"
+    }
+  },
+  "Auth": {
+    "login": {
+      "title": "Connexion",
+      "subtitle": "Accédez à votre espace VSME-Easy",
+      "email": "Email",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "forgotPassword": "Mot de passe oublié ?",
+      "noAccount": "Pas encore de compte ?",
+      "register": "Créer un compte"
+    },
+    "register": {
+      "title": "Inscription",
+      "subtitle": "Créez votre compte VSME-Easy gratuitement",
+      "name": "Nom complet",
+      "email": "Email",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "submit": "Créer mon compte",
+      "hasAccount": "Déjà un compte ?",
+      "login": "Se connecter",
+      "terms": "En créant un compte, vous acceptez nos",
+      "termsLink": "conditions d'utilisation",
+      "and": "et notre",
+      "privacyLink": "politique de confidentialité"
+    },
+    "forgotPassword": {
+      "title": "Mot de passe oublié",
+      "subtitle": "Entrez votre email pour recevoir un lien de réinitialisation",
+      "email": "Email",
+      "submit": "Envoyer le lien",
+      "success": "Email envoyé ! Vérifiez votre boîte de réception.",
+      "backToLogin": "Retour à la connexion"
+    },
+    "errors": {
+      "invalidCredentials": "Email ou mot de passe incorrect",
+      "emailExists": "Un compte existe déjà avec cet email",
+      "passwordMismatch": "Les mots de passe ne correspondent pas",
+      "weakPassword": "Le mot de passe doit contenir au moins 8 caractères"
     }
   },
   "Footer": {
-    "description": "La plateforme intelligente qui simplifie la fiscalité des indépendants français. Sécurité, précision et sérénité.",
+    "description": "L'outil de reporting ESG simplifié pour les PME françaises. Conforme VSME, calculs ADEME, exports professionnels.",
     "product": {
       "title": "Produit",
       "features": "Fonctionnalités",
-      "tvaCfe": "TVA & CFE",
-      "pricing": "Tarifs"
+      "pricing": "Tarifs",
+      "vsmeGuide": "Guide VSME"
     },
     "company": {
       "title": "Entreprise",
       "about": "À propos",
-      "blog": "Blog",
       "contact": "Contact",
       "support": "Support"
     },
     "legal": {
       "title": "Légal",
       "privacy": "Confidentialité",
-      "terms": "Conditions",
-      "gdpr": "RGPD"
+      "terms": "CGV",
+      "gdpr": "RGPD",
+      "mentions": "Mentions légales"
     },
-    "copyright": "© {year} Séra Technologies SAS",
+    "copyright": "© {year} VSME-Easy",
     "status": "Services opérationnels",
-    "tagline": "Fait à Paris avec rigueur"
+    "tagline": "Développé en France"
   },
   "Common": {
     "dashboard": "Tableau de bord",
@@ -388,11 +562,35 @@
     "cancel": "Annuler",
     "delete": "Supprimer",
     "edit": "Modifier",
+    "add": "Ajouter",
+    "create": "Créer",
     "loading": "Chargement...",
     "error": "Une erreur est survenue",
+    "success": "Succès",
     "perMonth": "par mois",
     "perYear": "par an",
     "free": "Gratuit",
-    "popular": "Populaire"
+    "popular": "Populaire",
+    "back": "Retour",
+    "continue": "Continuer",
+    "yes": "Oui",
+    "no": "Non",
+    "company": "Entreprise",
+    "reports": "Rapports",
+    "emissions": "Émissions",
+    "help": "Aide",
+    "search": "Rechercher"
+  },
+  "Errors": {
+    "404": {
+      "title": "Page non trouvée",
+      "description": "La page que vous recherchez n'existe pas.",
+      "backHome": "Retour à l'accueil"
+    },
+    "500": {
+      "title": "Erreur serveur",
+      "description": "Une erreur est survenue. Veuillez réessayer.",
+      "retry": "Réessayer"
+    }
   }
 }

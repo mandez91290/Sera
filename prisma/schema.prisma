@@ -1,0 +1,355 @@
+// VSME-Easy Database Schema
+// PostgreSQL with Neon serverless
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ============================================
+// USER & AUTH
+// ============================================
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  emailVerified DateTime?
+  passwordHash  String?
+  name          String?
+  image         String?
+
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  accounts      Account[]
+  sessions      Session[]
+  companies     Company[]
+
+  @@map("users")
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+// ============================================
+// COMPANY & ORGANIZATION
+// ============================================
+
+model Company {
+  id                String   @id @default(cuid())
+
+  name              String
+  siret             String?  @unique
+  siren             String?
+  legalForm         LegalForm?
+  naf               String?
+
+  address           String?
+  city              String?
+  postalCode        String?
+  country           String   @default("FR")
+  website           String?
+
+  employeeCount     Int?
+  revenueEuros      Decimal? @db.Decimal(15, 2)
+
+  fiscalYearEnd     Int      @default(12)
+
+  subscriptionTier  SubscriptionTier @default(FREE)
+  stripeCustomerId  String?
+  subscriptionEnds  DateTime?
+
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  userId            String
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sites             Site[]
+  reports           Report[]
+  employees         EmployeeData[]
+
+  @@map("companies")
+}
+
+enum LegalForm {
+  SAS
+  SARL
+  SA
+  EURL
+  SNC
+  AUTO_ENTREPRENEUR
+  ASSOCIATION
+  OTHER
+}
+
+enum SubscriptionTier {
+  FREE
+  STARTER
+  GROWTH
+  ENTERPRISE
+}
+
+model Site {
+  id              String   @id @default(cuid())
+  companyId       String
+  company         Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  name            String
+  address         String?
+  city            String?
+  postalCode      String?
+  country         String   @default("FR")
+
+  surfaceM2       Decimal? @db.Decimal(10, 2)
+  siteType        SiteType?
+
+  energyData      EnergyData[]
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("sites")
+}
+
+enum SiteType {
+  OFFICE
+  FACTORY
+  WAREHOUSE
+  STORE
+  MIXED
+  OTHER
+}
+
+// ============================================
+// REPORTS & DISCLOSURES
+// ============================================
+
+model Report {
+  id              String       @id @default(cuid())
+  companyId       String
+  company         Company      @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  reportingYear   Int
+  periodStart     DateTime
+  periodEnd       DateTime
+
+  status          ReportStatus @default(DRAFT)
+  completionPct   Int          @default(0)
+
+  pdfUrl          String?
+  pdfGeneratedAt  DateTime?
+
+  disclosures     Disclosure[]
+
+  totalScope1     Decimal?     @db.Decimal(12, 2)
+  totalScope2     Decimal?     @db.Decimal(12, 2)
+  totalScope3     Decimal?     @db.Decimal(12, 2)
+
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+  submittedAt     DateTime?
+
+  @@unique([companyId, reportingYear])
+  @@map("reports")
+}
+
+enum ReportStatus {
+  DRAFT
+  IN_PROGRESS
+  REVIEW
+  COMPLETED
+  EXPORTED
+}
+
+model Disclosure {
+  id              String          @id @default(cuid())
+  reportId        String
+  report          Report          @relation(fields: [reportId], references: [id], onDelete: Cascade)
+
+  vsmeCode        VsmeDisclosure
+
+  status          DisclosureStatus @default(NOT_STARTED)
+
+  data            Json?
+  notes           String?         @db.Text
+
+  isValid         Boolean         @default(false)
+  validationErrors Json?
+
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+
+  @@unique([reportId, vsmeCode])
+  @@map("disclosures")
+}
+
+enum VsmeDisclosure {
+  B1_BASIS_FOR_PREPARATION
+  B2_PRACTICES_FOR_TRANSITION
+  B3_ENERGY_GHG
+  B4_POLLUTION
+  B5_BIODIVERSITY
+  B6_WATER
+  B7_RESOURCE_USE
+  B8_WORKFORCE
+  B9_HEALTH_SAFETY
+  B10_REMUNERATION
+  B11_GOVERNANCE
+}
+
+enum DisclosureStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  SKIPPED
+}
+
+// ============================================
+// ENERGY & EMISSIONS DATA
+// ============================================
+
+model EnergyData {
+  id              String       @id @default(cuid())
+  siteId          String
+  site            Site         @relation(fields: [siteId], references: [id], onDelete: Cascade)
+
+  year            Int
+
+  electricityKwh  Decimal?     @db.Decimal(12, 2)
+  electricitySource ElectricitySource @default(GRID_FRANCE)
+
+  naturalGasKwh   Decimal?     @db.Decimal(12, 2)
+  fuelOilLiters   Decimal?     @db.Decimal(10, 2)
+  propaneLiters   Decimal?     @db.Decimal(10, 2)
+
+  solarKwh        Decimal?     @db.Decimal(10, 2)
+
+  scope1Emissions Decimal?     @db.Decimal(10, 4)
+  scope2Emissions Decimal?     @db.Decimal(10, 4)
+
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+
+  @@unique([siteId, year])
+  @@map("energy_data")
+}
+
+enum ElectricitySource {
+  GRID_FRANCE
+  GRID_EU_AVERAGE
+  RENEWABLE_CERTIFIED
+  SELF_GENERATED_SOLAR
+  SELF_GENERATED_WIND
+}
+
+// ============================================
+// EMPLOYEE DATA (for B8-B10)
+// ============================================
+
+model EmployeeData {
+  id              String   @id @default(cuid())
+  companyId       String
+  company         Company  @relation(fields: [companyId], references: [id], onDelete: Cascade)
+
+  year            Int
+
+  totalEmployees  Int
+  maleEmployees   Int?
+  femaleEmployees Int?
+  otherGender     Int?
+
+  permanentContracts Int?
+  fixedTermContracts Int?
+  apprentices        Int?
+  interns            Int?
+
+  workAccidents       Int?
+  fatalAccidents      Int?
+  lostTimeDays        Int?
+  accidentFrequencyRate Decimal? @db.Decimal(6, 2)
+
+  genderPayGapPct     Decimal? @db.Decimal(5, 2)
+  medianSalaryEuros   Decimal? @db.Decimal(10, 2)
+  ceoPayRatio         Decimal? @db.Decimal(6, 2)
+
+  trainingHours       Decimal? @db.Decimal(8, 2)
+  trainingInvestment  Decimal? @db.Decimal(10, 2)
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([companyId, year])
+  @@map("employee_data")
+}
+
+// ============================================
+// EMISSION FACTORS (Reference Data)
+// ============================================
+
+model EmissionFactor {
+  id              String   @id @default(cuid())
+
+  ademeId         String?  @unique
+
+  category        String
+  subcategory     String?
+  name            String
+  nameEn          String?
+
+  factorKgCO2e    Decimal  @db.Decimal(12, 6)
+  unit            String
+
+  scope           Int
+
+  validFrom       DateTime
+  validTo         DateTime?
+
+  source          String   @default("ADEME Base Carbone")
+  sourceUrl       String?
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("emission_factors")
+}

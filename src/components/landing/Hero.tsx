@@ -20,14 +20,14 @@ export function Hero() {
           transition={{ duration: 0.5 }}
           className="space-y-8"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-indigo-50 text-indigo-700 rounded-full border border-indigo-100 text-xs font-bold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full border border-emerald-100 text-xs font-bold uppercase tracking-wider">
             <Zap size={14} className="fill-current" />
             {t('badge')}
           </div>
 
           <h1 className="text-5xl md:text-7xl font-extrabold tracking-tightest leading-[1.1] text-slate-900">
             {t('title')}{' '}
-            <span className="text-indigo-600">{t('titleHighlight')}</span>.
+            <span className="text-emerald-600">{t('titleHighlight')}</span>.
           </h1>
 
           <p className="text-xl text-slate-500 font-medium leading-relaxed max-w-lg">
@@ -37,7 +37,7 @@ export function Hero() {
           <div className="flex flex-col sm:flex-row items-center gap-4 pt-4">
             <Button
               size="lg"
-              className="w-full sm:w-auto h-16 px-8 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-lg font-bold shadow-lg shadow-indigo-200 transition-all"
+              className="w-full sm:w-auto h-16 px-8 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-lg font-bold shadow-lg shadow-emerald-200 transition-all"
             >
               {t('ctaPrimary')}
               <ArrowRight size={20} className="ml-2" />
@@ -81,13 +81,13 @@ export function Hero() {
           <div className="relative bg-white rounded-3xl p-4 saas-shadow-lg border border-slate-200 overflow-hidden group">
             <Image
               src="/assets/hero.png"
-              alt="Tableau de bord Séra"
+              alt="VSME-Easy Dashboard - ESG Reporting"
               width={800}
               height={600}
               className="rounded-2xl transition-transform duration-700 group-hover:scale-[1.02]"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/5 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/5 to-transparent pointer-events-none" />
           </div>
 
           <div className="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl saas-shadow-lg border border-slate-200 max-w-[240px] hidden md:block animate-fade-in">

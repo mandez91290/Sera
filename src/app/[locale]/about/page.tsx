@@ -13,7 +13,7 @@ type Props = {
 export const metadata: Metadata = {
   title: 'À propos',
   description:
-    'Découvrez l'histoire de Séra et notre mission : rendre la fiscalité accessible à tous les entrepreneurs français.',
+    'Découvrez VSME-Easy : notre mission est de simplifier le reporting ESG pour les PME françaises avec une solution conforme aux normes EFRAG.',
 };
 
 export default async function AboutPage({ params }: Props) {
@@ -81,14 +81,14 @@ function AboutMission() {
 
   return (
     <section className="mb-24">
-      <div className="bg-gradient-to-br from-indigo-600 to-indigo-700 rounded-3xl p-12 text-white">
+      <div className="bg-gradient-to-br from-emerald-600 to-emerald-700 rounded-3xl p-12 text-white">
         <div className="flex items-start gap-6 mb-6">
           <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center flex-shrink-0">
             <Target size={32} />
           </div>
           <div>
             <h2 className="text-3xl font-bold mb-4">{t('title')}</h2>
-            <p className="text-xl text-indigo-100 font-medium leading-relaxed">
+            <p className="text-xl text-emerald-100 font-medium leading-relaxed">
               {t('description')}
             </p>
           </div>
@@ -106,13 +106,13 @@ function AboutValues() {
       icon: Shield,
       title: t('precision.title'),
       description: t('precision.description'),
-      color: 'indigo',
+      color: 'emerald',
     },
     {
       icon: Lightbulb,
       title: t('transparency.title'),
       description: t('transparency.description'),
-      color: 'emerald',
+      color: 'teal',
     },
     {
       icon: Target,
@@ -123,8 +123,8 @@ function AboutValues() {
   ];
 
   const colorClasses = {
-    indigo: 'bg-indigo-100 text-indigo-600',
     emerald: 'bg-emerald-100 text-emerald-600',
+    teal: 'bg-teal-100 text-teal-600',
     amber: 'bg-amber-100 text-amber-600',
   };
 

@@ -3,7 +3,7 @@
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { ArrowRight, Zap, Shield } from 'lucide-react';
+import { ArrowRight, Zap, Shield, CheckCircle2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const MotionDiv = motion.div;
@@ -12,17 +12,25 @@ export function Hero() {
   const t = useTranslations('Landing.hero');
 
   return (
-    <section className="relative pt-48 pb-32 px-6">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <section className="relative pt-48 pb-32 px-6 overflow-hidden">
+      {/* Animated background elements */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-200/30 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-br from-emerald-100/20 to-transparent rounded-full blur-3xl" />
+      </div>
+
+      <div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <MotionDiv
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
           className="space-y-8"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full border border-emerald-100 text-xs font-bold uppercase tracking-wider">
-            <Zap size={14} className="fill-current" />
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-emerald-50 text-emerald-700 rounded-full border border-emerald-200 text-xs font-bold uppercase tracking-wider shadow-sm">
+            <Sparkles size={14} className="text-emerald-500" />
             {t('badge')}
+            <span className="ml-1 px-2 py-0.5 bg-emerald-600 text-white rounded-full text-[10px]">NOUVEAU</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-extrabold tracking-tightest leading-[1.1] text-slate-900">
@@ -37,18 +45,34 @@ export function Hero() {
           <div className="flex flex-col sm:flex-row items-center gap-4 pt-4">
             <Button
               size="lg"
-              className="w-full sm:w-auto h-16 px-8 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-lg font-bold shadow-lg shadow-emerald-200 transition-all"
+              className="group w-full sm:w-auto h-16 px-8 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-lg font-bold shadow-lg shadow-emerald-200 hover:shadow-xl hover:shadow-emerald-300 transition-all hover:-translate-y-0.5"
             >
               {t('ctaPrimary')}
-              <ArrowRight size={20} className="ml-2" />
+              <ArrowRight size={20} className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button
               variant="outline"
               size="lg"
-              className="w-full sm:w-auto h-16 px-8 rounded-xl text-lg font-bold border-slate-200 hover:bg-white transition-all"
+              className="w-full sm:w-auto h-16 px-8 rounded-xl text-lg font-bold border-slate-200 hover:bg-white hover:border-emerald-200 transition-all"
             >
               {t('ctaSecondary')}
             </Button>
+          </div>
+
+          {/* Trust indicators */}
+          <div className="flex flex-wrap items-center gap-4 pt-4 text-sm text-slate-500 font-medium">
+            <div className="flex items-center gap-2">
+              <CheckCircle2 size={16} className="text-emerald-500" />
+              <span>Conforme EFRAG</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CheckCircle2 size={16} className="text-emerald-500" />
+              <span>RGPD</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CheckCircle2 size={16} className="text-emerald-500" />
+              <span>Sans engagement</span>
+            </div>
           </div>
 
           <div className="flex items-center gap-8 pt-8 border-t border-slate-200">

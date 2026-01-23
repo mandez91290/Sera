@@ -26,7 +26,7 @@ export function Testimonials() {
     <section className="py-24 px-6 bg-slate-50">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-sm font-bold text-indigo-600 uppercase tracking-[0.2em]">
+          <h2 className="text-sm font-bold text-emerald-600 uppercase tracking-[0.2em]">
             {t('heading')}
           </h2>
           <h3 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
@@ -40,7 +40,7 @@ export function Testimonials() {
               key={i}
               className="rounded-3xl p-8 bg-white border border-slate-200 hover:saas-shadow-md transition-all"
             >
-              <Quote size={32} className="text-indigo-600 mb-6" />
+              <Quote size={32} className="text-emerald-600 mb-6" />
               <blockquote className="space-y-6">
                 <p className="text-slate-600 font-medium leading-relaxed italic">
                   "{testimonial.quote}"

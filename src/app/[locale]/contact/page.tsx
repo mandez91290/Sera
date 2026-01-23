@@ -14,7 +14,7 @@ type Props = {
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Contactez l'équipe Séra. Support technique, questions commerciales, ou suggestions. Nous répondons sous 24h.',
+    'Contactez l'équipe VSME-Easy. Support technique, questions commerciales, ou suggestions. Nous répondons sous 24h.',
 };
 
 export default async function ContactPage({ params }: Props) {
@@ -71,20 +71,20 @@ function ContactInfo() {
       title: t('support.title'),
       email: t('support.email'),
       description: t('support.description'),
-      color: 'indigo',
+      color: 'emerald',
     },
     {
       icon: Mail,
       title: t('sales.title'),
       email: t('sales.email'),
       description: t('sales.description'),
-      color: 'emerald',
+      color: 'teal',
     },
   ];
 
   const colorClasses = {
-    indigo: 'bg-indigo-100 text-indigo-600',
     emerald: 'bg-emerald-100 text-emerald-600',
+    teal: 'bg-teal-100 text-teal-600',
   };
 
   return (
@@ -104,7 +104,7 @@ function ContactInfo() {
           </h3>
           <a
             href={`mailto:${contact.email}`}
-            className="text-indigo-600 font-semibold hover:underline block mb-2"
+            className="text-emerald-600 font-semibold hover:underline block mb-2"
           >
             {contact.email}
           </a>
@@ -126,7 +126,7 @@ function ContactInfo() {
             </p>
             <Link
               href="/#faq"
-              className="inline-block text-sm font-bold text-indigo-400 hover:text-indigo-300 transition-colors"
+              className="inline-block text-sm font-bold text-emerald-400 hover:text-emerald-300 transition-colors"
             >
               Voir la FAQ →
             </Link>

@@ -72,19 +72,19 @@ export function Footer() {
           </h5>
           <ul className="space-y-4 text-slate-300 font-medium text-sm">
             <li>
-              <a href="#" className="hover:text-white transition-colors">
+              <Link href="/legal/confidentialite" className="hover:text-white transition-colors">
                 {t('legal.privacy')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="hover:text-white transition-colors">
+              <Link href="/legal/cgv" className="hover:text-white transition-colors">
                 {t('legal.terms')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="hover:text-white transition-colors">
+              <Link href="/legal/mentions-legales" className="hover:text-white transition-colors">
                 {t('legal.gdpr')}
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

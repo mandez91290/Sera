@@ -53,7 +53,7 @@ export function ContactForm() {
               name="name"
               type="text"
               required
-              className="h-12 rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500"
+              className="h-12 rounded-xl border-slate-300 focus:border-emerald-500 focus:ring-emerald-500"
             />
           </div>
           <div className="space-y-2">
@@ -68,7 +68,7 @@ export function ContactForm() {
               name="email"
               type="email"
               required
-              className="h-12 rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500"
+              className="h-12 rounded-xl border-slate-300 focus:border-emerald-500 focus:ring-emerald-500"
             />
           </div>
         </div>
@@ -85,7 +85,7 @@ export function ContactForm() {
             name="subject"
             type="text"
             required
-            className="h-12 rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500"
+            className="h-12 rounded-xl border-slate-300 focus:border-emerald-500 focus:ring-emerald-500"
           />
         </div>
 
@@ -101,7 +101,7 @@ export function ContactForm() {
             name="message"
             required
             rows={6}
-            className="rounded-xl border-slate-300 focus:border-indigo-500 focus:ring-indigo-500 resize-none"
+            className="rounded-xl border-slate-300 focus:border-emerald-500 focus:ring-emerald-500 resize-none"
           />
         </div>
 
@@ -120,7 +120,7 @@ export function ContactForm() {
         <Button
           type="submit"
           disabled={isSubmitting}
-          className="w-full h-14 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-bold text-lg transition-all"
+          className="w-full h-14 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-lg transition-all"
         >
           {isSubmitting ? 'Envoi...' : t('send')}
         </Button>

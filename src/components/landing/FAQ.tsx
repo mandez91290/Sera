@@ -21,7 +21,7 @@ export function FAQ() {
     <section className="py-24 px-6 bg-white">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-sm font-bold text-indigo-600 uppercase tracking-[0.2em]">
+          <h2 className="text-sm font-bold text-emerald-600 uppercase tracking-[0.2em]">
             {t('heading')}
           </h2>
           <h3 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">

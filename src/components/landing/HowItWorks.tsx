@@ -9,7 +9,7 @@ export function HowItWorks() {
       icon: UserPlus,
       title: t('step1.title'),
       description: t('step1.description'),
-      color: 'bg-indigo-50 text-indigo-600',
+      color: 'bg-emerald-50 text-emerald-600',
     },
     {
       icon: Settings,
@@ -29,7 +29,7 @@ export function HowItWorks() {
     <section className="py-24 px-6 bg-slate-50">
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <h2 className="text-sm font-bold text-indigo-600 uppercase tracking-[0.2em]">
+          <h2 className="text-sm font-bold text-emerald-600 uppercase tracking-[0.2em]">
             {t('heading')}
           </h2>
           <h3 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
@@ -39,7 +39,7 @@ export function HowItWorks() {
 
         <div className="grid md:grid-cols-3 gap-12 relative">
           {/* Connection line */}
-          <div className="hidden md:block absolute top-16 left-0 right-0 h-0.5 bg-gradient-to-r from-indigo-200 via-emerald-200 to-amber-200" />
+          <div className="hidden md:block absolute top-16 left-0 right-0 h-0.5 bg-gradient-to-r from-emerald-200 via-teal-200 to-amber-200" />
 
           {steps.map((step, i) => (
             <div key={i} className="relative">

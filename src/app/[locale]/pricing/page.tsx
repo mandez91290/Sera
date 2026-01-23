@@ -14,7 +14,7 @@ type Props = {
 export const metadata: Metadata = {
   title: 'Tarifs',
   description:
-    'Tarifs simples et transparents pour gérer votre fiscalité d'auto-entrepreneur. Essai gratuit sans carte bancaire.',
+    'Tarifs simples et transparents pour votre reporting ESG VSME. Commencez gratuitement et exportez vos rapports conformes EFRAG.',
 };
 
 export default async function PricingPage({ params }: Props) {
@@ -76,7 +76,7 @@ function PricingFAQ() {
             className="bg-white rounded-2xl p-8 border border-slate-200"
           >
             <h3 className="text-lg font-bold text-slate-900 mb-3">
-              <Check size={20} className="inline mr-2 text-indigo-600" />
+              <Check size={20} className="inline mr-2 text-emerald-600" />
               {faq.question}
             </h3>
             <p className="text-slate-600 font-medium leading-relaxed ml-7">

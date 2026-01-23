@@ -25,7 +25,7 @@ export default async function LandingPage({ params }: Props) {
     <>
       <OrganizationSchema />
       <SoftwareSchema />
-      <div className="min-h-screen bg-slate-50 font-sans text-slate-900 selection:bg-indigo-100 overflow-x-hidden">
+      <div className="min-h-screen bg-slate-50 font-sans text-slate-900 selection:bg-emerald-100 overflow-x-hidden">
         <Navigation />
         <Hero />
         <SocialProof />
